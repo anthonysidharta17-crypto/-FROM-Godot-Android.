@@ -1,0 +1,882 @@
+[
+  {
+    "id": "npc_1",
+    "name": "Elias",
+    "role": "Cartógrafo",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Cartógrafo",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_2",
+    "name": "Helena",
+    "role": "Enfermeira",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Enfermeira",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_3",
+    "name": "Augusto",
+    "role": "Carpinteiro",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Carpinteiro",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_4",
+    "name": "Beatriz",
+    "role": "Cozinheira",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Cozinheira",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_5",
+    "name": "Caio",
+    "role": "Eletricista",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Eletricista",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_6",
+    "name": "Diana",
+    "role": "Professora",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Professora",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_7",
+    "name": "Eduardo",
+    "role": "Agricultor",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Agricultor",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_8",
+    "name": "Fernanda",
+    "role": "Costureira",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Costureira",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_9",
+    "name": "Gabriel",
+    "role": "Vigia",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Vigia",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_10",
+    "name": "Heloísa",
+    "role": "Bibliotecária",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Bibliotecária",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_11",
+    "name": "Igor",
+    "role": "Mecânico",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Mecânico",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_12",
+    "name": "Joana",
+    "role": "Bióloga",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Bióloga",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_13",
+    "name": "Kevin",
+    "role": "Mensageiro",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Mensageiro",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_14",
+    "name": "Lívia",
+    "role": "Fotógrafa",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Fotógrafa",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_15",
+    "name": "Miguel",
+    "role": "Pescador",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Pescador",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_16",
+    "name": "Nádia",
+    "role": "Farmacêutica",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Farmacêutica",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_17",
+    "name": "Otávio",
+    "role": "Pedreiro",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Pedreiro",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_18",
+    "name": "Paula",
+    "role": "Psicóloga",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Psicóloga",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_19",
+    "name": "Renato",
+    "role": "Motorista",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Motorista",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_20",
+    "name": "Sofia",
+    "role": "Jardineira",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Jardineira",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_21",
+    "name": "Tiago",
+    "role": "Rádio-operador",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Rádio-operador",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_22",
+    "name": "Úrsula",
+    "role": "Padeira",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Padeira",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_23",
+    "name": "Vinícius",
+    "role": "Geólogo",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Geólogo",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_24",
+    "name": "Wanda",
+    "role": "Cuidadora",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Cuidadora",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_25",
+    "name": "Yara",
+    "role": "Artista",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Artista",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_26",
+    "name": "Zeca",
+    "role": "Ferreiro",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Ferreiro",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_27",
+    "name": "Alice",
+    "role": "Estudante",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Estudante",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_28",
+    "name": "Bruno",
+    "role": "Bombeiro",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Bombeiro",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_29",
+    "name": "Cecília",
+    "role": "Veterinária",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Veterinária",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_30",
+    "name": "Daniel",
+    "role": "Contador",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Contador",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_31",
+    "name": "Estela",
+    "role": "Música",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Música",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_32",
+    "name": "Fábio",
+    "role": "Encanador",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Encanador",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_33",
+    "name": "Giovana",
+    "role": "Arquiteta",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Arquiteta",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_34",
+    "name": "Hugo",
+    "role": "Guarda",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Guarda",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_35",
+    "name": "Inês",
+    "role": "Historiadora",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Historiadora",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_36",
+    "name": "Júlio",
+    "role": "Cozinheiro",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Cozinheiro",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_37",
+    "name": "Karen",
+    "role": "Tradutora",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Tradutora",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_38",
+    "name": "Leandro",
+    "role": "Técnico",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Técnico",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_39",
+    "name": "Marta",
+    "role": "Administradora",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Administradora",
+    "home": "cidade",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  },
+  {
+    "id": "npc_40",
+    "name": "Nelson",
+    "role": "Marceneiro",
+    "goal": "Recuperar recursos e conhecimento ligados à função de Marceneiro",
+    "home": "colonia",
+    "trust": 0,
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar"
+      },
+      {
+        "hour": 18,
+        "action": "retornar ao abrigo"
+      }
+    ]
+  }
+]
