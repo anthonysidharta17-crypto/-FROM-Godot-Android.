@@ -1,0 +1,54 @@
+{
+  "id": "portal_grove",
+  "name": "Bosque de portais",
+  "position_m": [
+    -650,
+    0,
+    500
+  ],
+  "extent_m": [
+    120,
+    100
+  ],
+  "areas": [
+    {
+      "id": "portal_grove_0",
+      "name": "portal A",
+      "local_position_m": [
+        -24,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "portal_grove_1",
+      "name": "portal B",
+      "local_position_m": [
+        0,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "portal_grove_2",
+      "name": "portal C",
+      "local_position_m": [
+        24,
+        0,
+        0
+      ],
+      "discoverable": true
+    }
+  ],
+  "visual": "troncos ocos",
+  "collision": true,
+  "navmesh": true,
+  "map_discovery": true,
+  "assets": {
+    "pbr": true,
+    "lods": 3
+  },
+  "persistent": true
+}
