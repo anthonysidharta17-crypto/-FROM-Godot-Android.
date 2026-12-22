@@ -1,0 +1,59 @@
+{
+  "id": "npc_15",
+  "name": "Miguel",
+  "profession": "Pescador",
+  "age": 32,
+  "appearance": {
+    "height_cm": 165,
+    "hair": {
+      "style": "curto grisalho",
+      "color": "grisalho"
+    },
+    "eyes": "azuis",
+    "distinguishing_feature": "nariz assimétrico",
+    "clothing": {
+      "outer": "casaco ocre",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça de trabalho",
+      "footwear": "botas",
+      "accessory": "equipamento de Pescador"
+    }
+  },
+  "story": "perdeu um barco no lago sem correnteza",
+  "behavior": {
+    "temperament": "metódico",
+    "fear": "perder suprimentos",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Pescador"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_16",
+      "npc_22"
+    ]
+  },
+  "quest": {
+    "hook": "perdeu um barco no lago sem correnteza",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
