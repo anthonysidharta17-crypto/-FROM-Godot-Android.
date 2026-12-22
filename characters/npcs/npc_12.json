@@ -1,0 +1,59 @@
+{
+  "id": "npc_12",
+  "name": "Joana",
+  "profession": "Bióloga",
+  "age": 55,
+  "appearance": {
+    "height_cm": 168,
+    "hair": {
+      "style": "cacheado preso",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "distinguishing_feature": "sardas",
+    "clothing": {
+      "outer": "casaco cinza",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça de trabalho",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Bióloga"
+    }
+  },
+  "story": "coleta amostras de água que mudam de cor",
+  "behavior": {
+    "temperament": "cooperativo",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Bióloga"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_13",
+      "npc_19"
+    ]
+  },
+  "quest": {
+    "hook": "coleta amostras de água que mudam de cor",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
