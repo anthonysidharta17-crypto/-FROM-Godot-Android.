@@ -1,0 +1,75 @@
+{
+  "id": "arrival",
+  "players": [
+    1,
+    2
+  ],
+  "control": "cinematic_then_interactive",
+  "beats": [
+    {
+      "id": "drive",
+      "camera": "interior_car",
+      "dialogue": "A estrada está estranhamente vazia."
+    },
+    {
+      "id": "fallen_tree",
+      "action": "stop_vehicle",
+      "camera": "wide_tree",
+      "player_action": "exit_car"
+    },
+    {
+      "id": "crows",
+      "action": "crows_land_on_tree",
+      "audio": "wingbeats_and_calls",
+      "emotion": "unease",
+      "dialogue": "Vamos voltar. Não gosto disso."
+    },
+    {
+      "id": "return",
+      "player_action": "enter_car",
+      "action": "turn_around"
+    },
+    {
+      "id": "town_first",
+      "action": "drive_through_town",
+      "dialogue": "Talvez alguém saiba outra saída."
+    },
+    {
+      "id": "town_second",
+      "action": "repeat_same_town",
+      "dialogue": "Nós acabamos de passar por aqui."
+    },
+    {
+      "id": "town_third",
+      "action": "repeat_same_town",
+      "dialogue": "Isso não faz sentido."
+    },
+    {
+      "id": "intervention",
+      "action": "resident_disables_vehicle_offscreen",
+      "vehicle_state": "immobilized",
+      "camera": "reaction_and_stopped_vehicle",
+      "dialogue": "Parem! Vocês não vão sair por essa estrada."
+    },
+    {
+      "id": "explanation",
+      "speaker": "Elias",
+      "dialogue": "A estrada sempre traz vocês de volta. Quando escurecer, não abram portas nem janelas. Venham comigo."
+    },
+    {
+      "id": "shelter",
+      "action": "escort_to_safe_house",
+      "unlock": "free_exploration"
+    }
+  ],
+  "subtitles": {
+    "color": "white",
+    "outline": "black",
+    "background": false
+  },
+  "coop": {
+    "both_protagonists_present": true,
+    "shared_progress": true,
+    "skip_requires_both": true
+  }
+}
