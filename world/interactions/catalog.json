@@ -1,0 +1,82 @@
+{
+  "objects": [
+    {
+      "id": "bed",
+      "action": "rest",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "mirror",
+      "action": "reflect_character",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "tap",
+      "action": "toggle_water",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "shower",
+      "action": "toggle_water",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "stove",
+      "action": "toggle_heat",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "fridge",
+      "action": "open_container",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "drawer",
+      "action": "open_container",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "radio",
+      "action": "play_story_signal",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "tv",
+      "action": "play_story_event",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "switch",
+      "action": "toggle_light",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    },
+    {
+      "id": "wardrobe",
+      "action": "open_clothing_inventory",
+      "range_m": 2,
+      "persistent": true,
+      "animation_required": true
+    }
+  ],
+  "no_mandatory_hygiene": true
+}
