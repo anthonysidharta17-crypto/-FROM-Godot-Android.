@@ -1,0 +1,75 @@
+{
+  "id": "monster_32",
+  "name": "O Estranho",
+  "appearance": {
+    "clothing": "sobretudo escuro",
+    "hair": "grisalho",
+    "height_cm": 169,
+    "face": {
+      "jaw_width": 0.42,
+      "eye_spacing": 0.5800000000000001,
+      "lip_fullness": 0.5900000000000001
+    },
+    "human_form": "aparência humana convincente"
+  },
+  "behavior": {
+    "tactic": "repete frases de encontros anteriores",
+    "walk_speed": 1.2,
+    "can_run": false,
+    "can_enter_protected_shelter": false,
+    "can_speak": true,
+    "can_coordinate": true,
+    "knowledge": "fatos registrados no estado narrativo",
+    "states": [
+      "wander",
+      "observe",
+      "lure",
+      "approach",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ],
+    "dialogue": {
+      "lure": "Nós já nos conhecemos.",
+      "refused": "Ainda temos tempo.",
+      "retreat": "Vou voltar."
+    }
+  },
+  "deformation": {
+    "signature": "rosto quase imóvel até transformar",
+    "duration_seconds": 2.1,
+    "blend_shapes": {
+      "jaw_open": 0.9500000000000001,
+      "brow_down": 0.4,
+      "smile_left": 0.8,
+      "smile_right": 0.5
+    },
+    "claws_extend": true,
+    "teeth_reveal": true,
+    "restore_on_recovery": true
+  },
+  "ability": {
+    "id": "psychological_lure",
+    "effect": "repete frases de encontros anteriores"
+  },
+  "combat": {
+    "stun_seconds": 15,
+    "regenerates": true,
+    "grab_requires_contact": true
+  },
+  "assets": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "face_schema": "res://characters/face_schema.json",
+    "animations": [
+      "walk",
+      "idle",
+      "talk",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ]
+  }
+}
