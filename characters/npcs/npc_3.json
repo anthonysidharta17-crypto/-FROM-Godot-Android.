@@ -1,0 +1,59 @@
+{
+  "id": "npc_3",
+  "name": "Augusto",
+  "profession": "Carpinteiro",
+  "age": 36,
+  "appearance": {
+    "height_cm": 177,
+    "hair": {
+      "style": "raspado",
+      "color": "grisalho"
+    },
+    "eyes": "azuis",
+    "distinguishing_feature": "olheiras",
+    "clothing": {
+      "outer": "casaco azul petróleo",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça de trabalho",
+      "footwear": "botas",
+      "accessory": "equipamento de Carpinteiro"
+    }
+  },
+  "story": "construiu um abrigo que desabou e quer reparar o erro",
+  "behavior": {
+    "temperament": "desconfiado",
+    "fear": "perder suprimentos",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Carpinteiro"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_4",
+      "npc_10"
+    ]
+  },
+  "quest": {
+    "hook": "construiu um abrigo que desabou e quer reparar o erro",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
