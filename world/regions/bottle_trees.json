@@ -1,0 +1,54 @@
+{
+  "id": "bottle_trees",
+  "name": "Bosque de garrafas",
+  "position_m": [
+    850,
+    0,
+    950
+  ],
+  "extent_m": [
+    90,
+    80
+  ],
+  "areas": [
+    {
+      "id": "bottle_trees_0",
+      "name": "árvore principal",
+      "local_position_m": [
+        -18,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "bottle_trees_1",
+      "name": "trilha",
+      "local_position_m": [
+        0,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "bottle_trees_2",
+      "name": "clareira",
+      "local_position_m": [
+        18,
+        0,
+        0
+      ],
+      "discoverable": true
+    }
+  ],
+  "visual": "garrafas suspensas",
+  "collision": true,
+  "navmesh": true,
+  "map_discovery": true,
+  "assets": {
+    "pbr": true,
+    "lods": 3
+  },
+  "persistent": true
+}
