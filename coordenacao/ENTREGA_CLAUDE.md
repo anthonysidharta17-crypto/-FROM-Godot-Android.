@@ -1,0 +1,2 @@
+# Divisão de trabalho
+ChatGPT: fichas, regras, narrativa e especificações. Claude: integração das fichas JSON com IA, cenas, produção gráfica, animações, áudio e testes. Usar IDs existentes e validar schemas. Quatro protagonistas em characters/protagonists, 32 monstros em characters/monsters, armas em items/weapons. Os parâmetros são propostas de gameplay, não especificações de armas reais. As deformações exigem morphs específicos adicionais aos do face_schema. Nenhum asset ou integração foi validado ainda. Não marcar como finalizado sem teste.
