@@ -1,0 +1,75 @@
+{
+  "id": "monster_19",
+  "name": "A Comerciante",
+  "appearance": {
+    "clothing": "blusa azul e avental",
+    "hair": "preso",
+    "height_cm": 180,
+    "face": {
+      "jaw_width": 0.6,
+      "eye_spacing": 0.53,
+      "lip_fullness": 0.5
+    },
+    "human_form": "aparência humana convincente"
+  },
+  "behavior": {
+    "tactic": "oferece troca",
+    "walk_speed": 1.4,
+    "can_run": false,
+    "can_enter_protected_shelter": false,
+    "can_speak": true,
+    "can_coordinate": true,
+    "knowledge": "fatos registrados no estado narrativo",
+    "states": [
+      "wander",
+      "observe",
+      "lure",
+      "approach",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ],
+    "dialogue": {
+      "lure": "Tenho aquilo que você procura.",
+      "refused": "Ainda temos tempo.",
+      "retreat": "Vou voltar."
+    }
+  },
+  "deformation": {
+    "signature": "lábios esticados",
+    "duration_seconds": 1.9,
+    "blend_shapes": {
+      "jaw_open": 0.8500000000000001,
+      "brow_down": 0.8,
+      "smile_left": 0.7,
+      "smile_right": 0.6000000000000001
+    },
+    "claws_extend": true,
+    "teeth_reveal": true,
+    "restore_on_recovery": true
+  },
+  "ability": {
+    "id": "psychological_lure",
+    "effect": "oferece troca"
+  },
+  "combat": {
+    "stun_seconds": 15,
+    "regenerates": true,
+    "grab_requires_contact": true
+  },
+  "assets": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "face_schema": "res://characters/face_schema.json",
+    "animations": [
+      "walk",
+      "idle",
+      "talk",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ]
+  }
+}
