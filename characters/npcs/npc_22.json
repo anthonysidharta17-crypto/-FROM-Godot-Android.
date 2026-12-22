@@ -1,0 +1,58 @@
+{
+  "id": "npc_22",
+  "name": "Úrsula",
+  "profession": "Padeira",
+  "age": 52,
+  "story": "guarda farinha para emergência",
+  "appearance": {
+    "height_cm": 170,
+    "hair": {
+      "style": "cacheado preso",
+      "color": "preto"
+    },
+    "eyes": "verdes",
+    "clothing": {
+      "outer": "jaqueta verde",
+      "inner": "camiseta de algodão",
+      "lower": "jeans",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Padeira"
+    }
+  },
+  "behavior": {
+    "temperament": "cooperativo",
+    "fear": "isolamento",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Padeira"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_23",
+      "npc_29"
+    ]
+  },
+  "quest": {
+    "hook": "guarda farinha para emergência",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
