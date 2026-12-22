@@ -1,0 +1,74 @@
+{
+  "id": "settlement",
+  "name": "Povoado antigo",
+  "position_m": [
+    -1000,
+    0,
+    1200
+  ],
+  "extent_m": [
+    180,
+    140
+  ],
+  "areas": [
+    {
+      "id": "settlement_0",
+      "name": "cabana 1",
+      "local_position_m": [
+        -36,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "settlement_1",
+      "name": "cabana 2",
+      "local_position_m": [
+        0,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "settlement_2",
+      "name": "cabana 3",
+      "local_position_m": [
+        36,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "settlement_3",
+      "name": "efígies",
+      "local_position_m": [
+        -36,
+        0,
+        28
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "settlement_4",
+      "name": "pedras vermelhas",
+      "local_position_m": [
+        0,
+        0,
+        28
+      ],
+      "discoverable": true
+    }
+  ],
+  "visual": "madeira envelhecida",
+  "collision": true,
+  "navmesh": true,
+  "map_discovery": true,
+  "assets": {
+    "pbr": true,
+    "lods": 3
+  },
+  "persistent": true
+}
