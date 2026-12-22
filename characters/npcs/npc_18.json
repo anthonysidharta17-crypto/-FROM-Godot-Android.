@@ -1,0 +1,59 @@
+{
+  "id": "npc_18",
+  "name": "Paula",
+  "profession": "Psicóloga",
+  "age": 53,
+  "appearance": {
+    "height_cm": 162,
+    "hair": {
+      "style": "raspado",
+      "color": "preto"
+    },
+    "eyes": "verdes",
+    "distinguishing_feature": "olheiras",
+    "clothing": {
+      "outer": "casaco verde oliva",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça de trabalho",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Psicóloga"
+    }
+  },
+  "story": "ouve relatos de sonhos idênticos entre moradores",
+  "behavior": {
+    "temperament": "desconfiado",
+    "fear": "isolamento",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Psicóloga"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_19",
+      "npc_25"
+    ]
+  },
+  "quest": {
+    "hook": "ouve relatos de sonhos idênticos entre moradores",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
