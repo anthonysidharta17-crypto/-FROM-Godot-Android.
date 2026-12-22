@@ -1,0 +1,58 @@
+{
+  "id": "npc_24",
+  "name": "Wanda",
+  "profession": "Cuidadora",
+  "age": 26,
+  "story": "protege um morador silencioso",
+  "appearance": {
+    "height_cm": 156,
+    "hair": {
+      "style": "longo trançado",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "clothing": {
+      "outer": "casaco cinza",
+      "inner": "camiseta de algodão",
+      "lower": "calça de trabalho",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Cuidadora"
+    }
+  },
+  "behavior": {
+    "temperament": "impulsivo",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Cuidadora"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_25",
+      "npc_31"
+    ]
+  },
+  "quest": {
+    "hook": "protege um morador silencioso",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
