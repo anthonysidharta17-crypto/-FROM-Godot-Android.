@@ -1,0 +1,59 @@
+{
+  "id": "npc_14",
+  "name": "Lívia",
+  "profession": "Fotógrafa",
+  "age": 25,
+  "appearance": {
+    "height_cm": 190,
+    "hair": {
+      "style": "longo trançado",
+      "color": "preto"
+    },
+    "eyes": "verdes",
+    "distinguishing_feature": "covinha",
+    "clothing": {
+      "outer": "casaco bege",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça cargo",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Fotógrafa"
+    }
+  },
+  "story": "fotografou uma janela que não existe",
+  "behavior": {
+    "temperament": "impulsivo",
+    "fear": "isolamento",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Fotógrafa"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_15",
+      "npc_21"
+    ]
+  },
+  "quest": {
+    "hook": "fotografou uma janela que não existe",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
