@@ -1,0 +1,75 @@
+{
+  "id": "monster_18",
+  "name": "O Jardineiro",
+  "appearance": {
+    "clothing": "avental verde",
+    "hair": "ondulado",
+    "height_cm": 171,
+    "face": {
+      "jaw_width": 0.51,
+      "eye_spacing": 0.48,
+      "lip_fullness": 0.41000000000000003
+    },
+    "human_form": "aparência humana convincente"
+  },
+  "behavior": {
+    "tactic": "oferece sementes",
+    "walk_speed": 1.3,
+    "can_run": false,
+    "can_enter_protected_shelter": false,
+    "can_speak": true,
+    "can_coordinate": true,
+    "knowledge": "fatos registrados no estado narrativo",
+    "states": [
+      "wander",
+      "observe",
+      "lure",
+      "approach",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ],
+    "dialogue": {
+      "lure": "As flores ainda crescem.",
+      "refused": "Ainda temos tempo.",
+      "retreat": "Vou voltar."
+    }
+  },
+  "deformation": {
+    "signature": "dedos curvados",
+    "duration_seconds": 1.7,
+    "blend_shapes": {
+      "jaw_open": 0.75,
+      "brow_down": 0.6000000000000001,
+      "smile_left": 0.6,
+      "smile_right": 0.7000000000000001
+    },
+    "claws_extend": true,
+    "teeth_reveal": true,
+    "restore_on_recovery": true
+  },
+  "ability": {
+    "id": "psychological_lure",
+    "effect": "oferece sementes"
+  },
+  "combat": {
+    "stun_seconds": 15,
+    "regenerates": true,
+    "grab_requires_contact": true
+  },
+  "assets": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "face_schema": "res://characters/face_schema.json",
+    "animations": [
+      "walk",
+      "idle",
+      "talk",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ]
+  }
+}
