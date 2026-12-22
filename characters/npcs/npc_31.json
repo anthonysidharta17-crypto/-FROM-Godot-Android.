@@ -1,0 +1,58 @@
+{
+  "id": "npc_31",
+  "name": "Estela",
+  "profession": "Música",
+  "age": 35,
+  "story": "reconhece melodia dos túneis",
+  "appearance": {
+    "height_cm": 161,
+    "hair": {
+      "style": "curto ondulado",
+      "color": "grisalho"
+    },
+    "eyes": "azuis",
+    "clothing": {
+      "outer": "blusão azul",
+      "inner": "camiseta de algodão",
+      "lower": "jeans",
+      "footwear": "botas",
+      "accessory": "equipamento de Música"
+    }
+  },
+  "behavior": {
+    "temperament": "reservado",
+    "fear": "perder suprimentos",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Música"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_32",
+      "npc_38"
+    ]
+  },
+  "quest": {
+    "hook": "reconhece melodia dos túneis",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
