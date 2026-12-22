@@ -1,0 +1,75 @@
+{
+  "id": "monster_20",
+  "name": "O Lenhador",
+  "appearance": {
+    "clothing": "camisa xadrez vermelha",
+    "hair": "grisalho",
+    "height_cm": 189,
+    "face": {
+      "jaw_width": 0.69,
+      "eye_spacing": 0.5800000000000001,
+      "lip_fullness": 0.5900000000000001
+    },
+    "human_form": "aparência humana convincente"
+  },
+  "behavior": {
+    "tactic": "finge conhecer trilhas",
+    "walk_speed": 1.5,
+    "can_run": false,
+    "can_enter_protected_shelter": false,
+    "can_speak": true,
+    "can_coordinate": true,
+    "knowledge": "fatos registrados no estado narrativo",
+    "states": [
+      "wander",
+      "observe",
+      "lure",
+      "approach",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ],
+    "dialogue": {
+      "lure": "Posso mostrar o caminho.",
+      "refused": "Ainda temos tempo.",
+      "retreat": "Vou voltar."
+    }
+  },
+  "deformation": {
+    "signature": "mandíbula larga",
+    "duration_seconds": 2.1,
+    "blend_shapes": {
+      "jaw_open": 0.9500000000000001,
+      "brow_down": 0.4,
+      "smile_left": 0.8,
+      "smile_right": 0.5
+    },
+    "claws_extend": true,
+    "teeth_reveal": true,
+    "restore_on_recovery": true
+  },
+  "ability": {
+    "id": "psychological_lure",
+    "effect": "finge conhecer trilhas"
+  },
+  "combat": {
+    "stun_seconds": 15,
+    "regenerates": true,
+    "grab_requires_contact": true
+  },
+  "assets": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "face_schema": "res://characters/face_schema.json",
+    "animations": [
+      "walk",
+      "idle",
+      "talk",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ]
+  }
+}
