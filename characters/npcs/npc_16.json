@@ -1,0 +1,59 @@
+{
+  "id": "npc_16",
+  "name": "Nádia",
+  "profession": "Farmacêutica",
+  "age": 39,
+  "appearance": {
+    "height_cm": 176,
+    "hair": {
+      "style": "curto ondulado",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "distinguishing_feature": "cicatriz discreta na sobrancelha",
+    "clothing": {
+      "outer": "casaco azul marinho",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "jeans",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Farmacêutica"
+    }
+  },
+  "story": "mantém um registro de remédios desaparecidos",
+  "behavior": {
+    "temperament": "reservado",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Farmacêutica"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_17",
+      "npc_23"
+    ]
+  },
+  "quest": {
+    "hook": "mantém um registro de remédios desaparecidos",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
