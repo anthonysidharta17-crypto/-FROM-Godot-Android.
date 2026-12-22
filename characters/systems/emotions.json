@@ -1,0 +1,71 @@
+{
+  "needs": {
+    "hunger": false,
+    "thirst": false,
+    "hygiene": false
+  },
+  "dimensions": {
+    "fear": [
+      0,
+      100
+    ],
+    "stress": [
+      0,
+      100
+    ],
+    "grief": [
+      0,
+      100
+    ],
+    "hope": [
+      0,
+      100
+    ],
+    "anger": [
+      0,
+      100
+    ]
+  },
+  "events": {
+    "monster_seen": {
+      "fear": 20,
+      "stress": 10
+    },
+    "protected_shelter": {
+      "fear": -15
+    },
+    "friend_death": {
+      "grief": 35,
+      "hope": -20
+    },
+    "player_help": {
+      "hope": 15,
+      "stress": -10
+    },
+    "betrayal": {
+      "anger": 25,
+      "stress": 15
+    }
+  },
+  "decay_per_safe_hour": {
+    "fear": 8,
+    "stress": 5,
+    "anger": 3
+  },
+  "thresholds": {
+    "fear_high": 70,
+    "stress_high": 80,
+    "grief_high": 65
+  },
+  "behavior": {
+    "fear_high": "seek_shelter_or_trusted_person",
+    "stress_high": "shorter_dialogue_and_hesitation",
+    "grief_high": "mourning_and_optional_support_quest"
+  },
+  "constraints": [
+    "no forced player input",
+    "no clinical diagnosis",
+    "NPC decisions consider personality and relationships"
+  ],
+  "persistence": true
+}
