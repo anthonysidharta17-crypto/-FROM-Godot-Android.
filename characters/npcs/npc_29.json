@@ -1,0 +1,58 @@
+{
+  "id": "npc_29",
+  "name": "Cecília",
+  "profession": "Veterinária",
+  "age": 61,
+  "story": "observa animais evitando trilhas",
+  "appearance": {
+    "height_cm": 175,
+    "hair": {
+      "style": "longo trançado",
+      "color": "castanho"
+    },
+    "eyes": "castanhos",
+    "clothing": {
+      "outer": "casaco marrom",
+      "inner": "camiseta de algodão",
+      "lower": "calça cargo",
+      "footwear": "botas",
+      "accessory": "equipamento de Veterinária"
+    }
+  },
+  "behavior": {
+    "temperament": "impulsivo",
+    "fear": "escuridão",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Veterinária"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_30",
+      "npc_36"
+    ]
+  },
+  "quest": {
+    "hook": "observa animais evitando trilhas",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
