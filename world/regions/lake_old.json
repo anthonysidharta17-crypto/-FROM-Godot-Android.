@@ -1,0 +1,54 @@
+{
+  "id": "lake_old",
+  "name": "Lago do povoado",
+  "position_m": [
+    -1200,
+    0,
+    900
+  ],
+  "extent_m": [
+    320,
+    220
+  ],
+  "areas": [
+    {
+      "id": "lake_old_0",
+      "name": "margem",
+      "local_position_m": [
+        -64,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "lake_old_1",
+      "name": "passarela",
+      "local_position_m": [
+        0,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "lake_old_2",
+      "name": "pesca",
+      "local_position_m": [
+        64,
+        0,
+        0
+      ],
+      "discoverable": true
+    }
+  ],
+  "visual": "neblina e pedras",
+  "collision": true,
+  "navmesh": true,
+  "map_discovery": true,
+  "assets": {
+    "pbr": true,
+    "lods": 3
+  },
+  "persistent": true
+}
