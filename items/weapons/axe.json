@@ -1,0 +1,33 @@
+{
+  "id": "axe",
+  "name": "Machado de resgate",
+  "appearance": "cabo vermelho, cabeça metálica desgastada",
+  "gameplay": {
+    "capacity": 0,
+    "ammo_id": null,
+    "monster_stun_seconds": 0,
+    "damage_game_units": 25,
+    "monster_permanent_kill": false,
+    "requires_inventory": true,
+    "requires_animation_event": true,
+    "server_authoritative": true,
+    "consume_ammo": false,
+    "role": "ferramenta e defesa emergencial"
+  },
+  "assets": {
+    "format": "glb",
+    "pbr": true,
+    "first_person_grip_socket": true,
+    "third_person_grip_socket": true,
+    "animations": [
+      "equip",
+      "idle",
+      "use"
+    ],
+    "audio": [
+      "equip",
+      "use"
+    ],
+    "lods": 3
+  }
+}
