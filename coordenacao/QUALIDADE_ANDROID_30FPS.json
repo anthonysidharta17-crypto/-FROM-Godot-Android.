@@ -1,0 +1,108 @@
+{
+  "target": {
+    "fps": 30,
+    "frame_ms": 33.33,
+    "device": "Android intermediário; validar em aparelho real",
+    "dynamic_resolution": [
+      0.65,
+      1
+    ],
+    "test_minutes": 20
+  },
+  "characters": {
+    "protagonists": 4,
+    "npcs": 40,
+    "monsters": 32,
+    "mesh": {
+      "lod_triangles": [
+        30000,
+        12000,
+        4000,
+        1000
+      ],
+      "separate_clothing": true,
+      "skin_pbr": true,
+      "eyes_cornea": true
+    },
+    "hair": {
+      "method": "hair cards with strand textures",
+      "individual_strand_detail_in_texture": true,
+      "lod_cards": [
+        180,
+        80,
+        24
+      ],
+      "physics_near_camera_only": true
+    },
+    "rig": {
+      "finger_joints": 3,
+      "facial_blendshapes": [
+        "blink_left",
+        "blink_right",
+        "jaw_open",
+        "smile",
+        "fear",
+        "anger",
+        "viseme_A",
+        "viseme_O",
+        "viseme_M"
+      ],
+      "ik": [
+        "feet",
+        "hands"
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "run",
+        "turn",
+        "crouch",
+        "talk",
+        "interact",
+        "injured",
+        "grab",
+        "escape"
+      ],
+      "monster_run": false
+    },
+    "ai": {
+      "npc_schedule": true,
+      "memory": true,
+      "relationships": true,
+      "monster_coordinated_lure": true,
+      "near_update_hz": 10,
+      "far_update_hz": 1
+    }
+  },
+  "render": {
+    "texture_sizes": [
+      512,
+      1024,
+      2048
+    ],
+    "compression": "ASTC or ETC2",
+    "shadowed_lights_near": 2,
+    "instancing": true,
+    "occlusion": true,
+    "streaming": true
+  },
+  "coop": {
+    "max_players": 3,
+    "host_authority": true,
+    "network_tick_hz": 15,
+    "interpolation": true
+  },
+  "acceptance": {
+    "p95_frame_ms": 33.33,
+    "check": [
+      "thermal throttling",
+      "three players",
+      "rain at night",
+      "colony crowd",
+      "hair and face closeups",
+      "no clipping",
+      "save reload"
+    ],
+    "status": "requirements only; not implemented or measured"
+  }
+}
