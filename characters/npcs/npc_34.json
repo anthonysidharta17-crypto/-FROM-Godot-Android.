@@ -1,0 +1,58 @@
+{
+  "id": "npc_34",
+  "name": "Hugo",
+  "profession": "Guarda",
+  "age": 56,
+  "story": "esconde segredo da primeira noite",
+  "appearance": {
+    "height_cm": 158,
+    "hair": {
+      "style": "longo trançado",
+      "color": "preto"
+    },
+    "eyes": "verdes",
+    "clothing": {
+      "outer": "jaqueta verde",
+      "inner": "camiseta de algodão",
+      "lower": "jeans",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Guarda"
+    }
+  },
+  "behavior": {
+    "temperament": "impulsivo",
+    "fear": "isolamento",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Guarda"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_35",
+      "npc_1"
+    ]
+  },
+  "quest": {
+    "hook": "esconde segredo da primeira noite",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
