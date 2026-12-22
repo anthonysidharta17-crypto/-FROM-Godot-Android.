@@ -1,0 +1,74 @@
+{
+  "id": "tunnels",
+  "name": "Túneis",
+  "position_m": [
+    60,
+    -12,
+    0
+  ],
+  "extent_m": [
+    1600,
+    1200
+  ],
+  "areas": [
+    {
+      "id": "tunnels_0",
+      "name": "entrada",
+      "local_position_m": [
+        -320,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "tunnels_1",
+      "name": "galeria central",
+      "local_position_m": [
+        0,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "tunnels_2",
+      "name": "câmara de repouso",
+      "local_position_m": [
+        320,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "tunnels_3",
+      "name": "bifurcação",
+      "local_position_m": [
+        -320,
+        0,
+        240
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "tunnels_4",
+      "name": "saída floresta",
+      "local_position_m": [
+        0,
+        0,
+        240
+      ],
+      "discoverable": true
+    }
+  ],
+  "visual": "rocha úmida, escuridão",
+  "collision": true,
+  "navmesh": true,
+  "map_discovery": true,
+  "assets": {
+    "pbr": true,
+    "lods": 3
+  },
+  "persistent": true
+}
