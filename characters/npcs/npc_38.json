@@ -1,0 +1,58 @@
+{
+  "id": "npc_38",
+  "name": "Leandro",
+  "profession": "Técnico",
+  "age": 44,
+  "story": "repara relógios que param juntos",
+  "appearance": {
+    "height_cm": 166,
+    "hair": {
+      "style": "raspado",
+      "color": "preto"
+    },
+    "eyes": "verdes",
+    "clothing": {
+      "outer": "jaqueta verde",
+      "inner": "camiseta de algodão",
+      "lower": "calça cargo",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Técnico"
+    }
+  },
+  "behavior": {
+    "temperament": "desconfiado",
+    "fear": "isolamento",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Técnico"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_39",
+      "npc_5"
+    ]
+  },
+  "quest": {
+    "hook": "repara relógios que param juntos",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
