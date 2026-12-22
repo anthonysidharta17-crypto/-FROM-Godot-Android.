@@ -57,6 +57,21 @@ for p in sorted((root/'world/buildings').glob('*.json')):
     for sign in (-1,1):
         panel=shape('Roof slope',(sign*half/2,0,h*floors+half*math.tan(pitch)/2),(half/math.cos(pitch),l+2*over,.18),roof)
         panel.rotation_euler.y=sign*pitch
+    # Exterior trim is actual exported mesh geometry, not shader-only detail.
+    trim=material('Aged painted trim',(.21,.19,.16),.82)
+    for level in range(floors):
+        z=level*h
+        for x in (-dw/2-.045,dw/2+.045):
+            if level==0:
+                shape('Door jamb',(x,-l/2-t/2-.025,z+dh/2),(.09,.08,dh),trim)
+        if level==0:
+            shape('Door header trim',(0,-l/2-t/2-.025,z+dh+.045),(dw+.18,.08,.09),trim)
+        for x in (-w/2,w/2):
+            for y in (-l/2,l/2):
+                shape('Corner weatherboard',(x,y,z+h/2),(.12,.12,h),trim)
+        for x in (-w/2-t/2-.025,w/2+t/2+.025):
+            shape('Side baseboard',(x,0,z+.18),(.06,l,.16),trim)
+        shape('Rear baseboard',(0,l/2+t/2+.025,z+.18),(w,.06,.16),trim)
     save(p,'buildings')
 for category in ('protagonists','npcs','monsters'):
     for p in sorted((root/'characters'/category).glob('*.json')):
