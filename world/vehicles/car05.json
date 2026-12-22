@@ -1,0 +1,34 @@
+{
+  "id": "car05",
+  "name": "utilitário verde",
+  "position_m": [
+    108,
+    0,
+    5
+  ],
+  "working": true,
+  "fuel_percent": 40,
+  "battery_percent": 80,
+  "engine_condition": 85,
+  "repairable": false,
+  "repair_requirements": [],
+  "seats": 4,
+  "doors_interactive": true,
+  "trunk": {
+    "id": "car05_trunk",
+    "contents": {
+      "water_bottle": 1
+    }
+  },
+  "map": {
+    "initially_hidden": true,
+    "reveal_condition": "inspect_vehicle"
+  },
+  "assets": {
+    "format": "glb",
+    "separate_wheels": true,
+    "door_pivots": true,
+    "interior": true
+  },
+  "script": "res://scripts/vehicle.gd"
+}
