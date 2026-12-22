@@ -1,0 +1,153 @@
+{
+  "units": "meters",
+  "axis": "X east, Z south, Y up",
+  "road": {
+    "start": [
+      -30,
+      0,
+      0
+    ],
+    "end": [
+      150,
+      0,
+      0
+    ],
+    "length": 180,
+    "width": 7,
+    "sidewalk_width": 1.5,
+    "shoulder_width": 1
+  },
+  "house_spacing_center": 24,
+  "buildings": [
+    {
+      "id": "h01",
+      "name": "Casa de Elias",
+      "position": [
+        0,
+        0,
+        12
+      ],
+      "file": "res://world/buildings/h01.json"
+    },
+    {
+      "id": "h02",
+      "name": "Casa de Helena",
+      "position": [
+        24,
+        0,
+        12
+      ],
+      "file": "res://world/buildings/h02.json"
+    },
+    {
+      "id": "h03",
+      "name": "Casa de Augusto",
+      "position": [
+        48,
+        0,
+        12
+      ],
+      "file": "res://world/buildings/h03.json"
+    },
+    {
+      "id": "h04",
+      "name": "Casa de Beatriz",
+      "position": [
+        72,
+        0,
+        12
+      ],
+      "file": "res://world/buildings/h04.json"
+    },
+    {
+      "id": "h05",
+      "name": "Casa de Caio",
+      "position": [
+        96,
+        0,
+        12
+      ],
+      "file": "res://world/buildings/h05.json"
+    },
+    {
+      "id": "h06",
+      "name": "Casa de Diana",
+      "position": [
+        120,
+        0,
+        12
+      ],
+      "file": "res://world/buildings/h06.json"
+    },
+    {
+      "id": "h07",
+      "name": "Casa de Eduardo",
+      "position": [
+        0,
+        0,
+        -12
+      ],
+      "file": "res://world/buildings/h07.json"
+    },
+    {
+      "id": "h08",
+      "name": "Casa de Fernanda",
+      "position": [
+        24,
+        0,
+        -12
+      ],
+      "file": "res://world/buildings/h08.json"
+    },
+    {
+      "id": "h09",
+      "name": "Casa de Gabriel",
+      "position": [
+        48,
+        0,
+        -12
+      ],
+      "file": "res://world/buildings/h09.json"
+    },
+    {
+      "id": "h10",
+      "name": "Casa de Heloísa",
+      "position": [
+        72,
+        0,
+        -12
+      ],
+      "file": "res://world/buildings/h10.json"
+    },
+    {
+      "id": "h11",
+      "name": "Casa de Igor",
+      "position": [
+        96,
+        0,
+        -12
+      ],
+      "file": "res://world/buildings/h11.json"
+    },
+    {
+      "id": "h12",
+      "name": "Casa de Joana",
+      "position": [
+        120,
+        0,
+        -12
+      ],
+      "file": "res://world/buildings/h12.json"
+    },
+    {
+      "id": "colonia",
+      "name": "Casa Colônia",
+      "position": [
+        180,
+        0,
+        65
+      ],
+      "file": "res://world/buildings/colonia.json"
+    }
+  ]
+}
