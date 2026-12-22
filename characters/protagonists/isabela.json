@@ -1,0 +1,64 @@
+{
+  "id": "isabela",
+  "name": "Isabela",
+  "age": 29,
+  "role": "Paramédica",
+  "story": "voltava de um plantão e encontrou a estrada bloqueada; teme repetir uma perda profissional",
+  "appearance": {
+    "height_cm": 166,
+    "hair": "cacheado castanho preso",
+    "eyes": "mel",
+    "clothes": "casaco verde, camiseta branca, calça cargo, botas leves",
+    "face": {
+      "face_width": 0.43,
+      "jaw_width": 0.38,
+      "chin_length": 0.42,
+      "cheekbone_height": 0.7,
+      "nose_width": 0.44,
+      "nose_length": 0.42,
+      "eye_spacing": 0.58,
+      "eye_size": 0.62,
+      "brow_height": 0.6,
+      "lip_fullness": 0.65,
+      "ear_size": 0.44
+    }
+  },
+  "behavior": {
+    "personality": "empática, firme em crises",
+    "fear": "não conseguir salvar alguém",
+    "dialogue": {
+      "arrival": "Olhe para mim. Respire devagar.",
+      "night": "Precisamos encontrar abrigo.",
+      "injured": "Preciso de ajuda.",
+      "coop": "Vamos juntos."
+    }
+  },
+  "skill": {
+    "id": "primeiros socorros",
+    "level": 1,
+    "cooldown_seconds": 30,
+    "requires_resources": true
+  },
+  "stats": {
+    "health": 100,
+    "stamina": 100,
+    "walk_speed": 3.5,
+    "run_speed": 5.5
+  },
+  "assets": {
+    "rig": "humanoid",
+    "face_schema": "res://characters/face_schema.json",
+    "clothing_separate": true,
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "crouch",
+      "interact",
+      "injured",
+      "grabbed",
+      "escape",
+      "talk"
+    ]
+  }
+}
