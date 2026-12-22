@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "water_bottle",
+      "name": "água",
+      "role": "consumível opcional",
+      "stack_limit": 10
+    },
+    {
+      "id": "canned_food",
+      "name": "comida enlatada",
+      "role": "recurso narrativo",
+      "stack_limit": 10
+    },
+    {
+      "id": "bandage",
+      "name": "curativo",
+      "role": "cura",
+      "stack_limit": 10
+    },
+    {
+      "id": "antiseptic",
+      "name": "antisséptico",
+      "role": "tratamento",
+      "stack_limit": 10
+    },
+    {
+      "id": "repair_kit",
+      "name": "kit de reparo",
+      "role": "reparo",
+      "stack_limit": 10
+    },
+    {
+      "id": "battery",
+      "name": "bateria",
+      "role": "energia",
+      "stack_limit": 10
+    },
+    {
+      "id": "flashlight",
+      "name": "lanterna",
+      "role": "iluminação",
+      "stack_limit": 10
+    },
+    {
+      "id": "talisman",
+      "name": "talismã",
+      "role": "proteção",
+      "stack_limit": 10
+    },
+    {
+      "id": "cryon_x",
+      "name": "Cryon-X",
+      "role": "munição fictícia",
+      "stack_limit": 10
+    },
+    {
+      "id": "shirt",
+      "name": "camiseta",
+      "role": "roupa",
+      "stack_limit": 10
+    },
+    {
+      "id": "coat",
+      "name": "casaco",
+      "role": "roupa",
+      "stack_limit": 10
+    },
+    {
+      "id": "scrap",
+      "name": "sucata",
+      "role": "reparo",
+      "stack_limit": 10
+    }
+  ]
+}
