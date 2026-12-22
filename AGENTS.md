@@ -1,0 +1,2 @@
+# Regras de desenvolvimento
+Leia ESPECIFICACOES.md e CLAUDE.md. Importe e inspecione o projeto original antes de alterar gráficos. Não substitua assets aprovados. Trabalhe em branches separadas, registre tarefas e commits, revise diffs e testes de outros agentes. Não declare conclusão sem evidência de execução. Não publique segredos nem assets sem licença. Use personagens e narrativa originais inspirados no gênero. Entrega: APK Android assinado e testado em aparelhos reais; não confundir protótipo com produto final.
