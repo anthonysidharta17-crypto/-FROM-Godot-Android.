@@ -1,0 +1,58 @@
+{
+  "id": "npc_26",
+  "name": "Zeca",
+  "profession": "Ferreiro",
+  "age": 40,
+  "story": "forja uma chave misteriosa",
+  "appearance": {
+    "height_cm": 178,
+    "hair": {
+      "style": "curto ondulado",
+      "color": "preto"
+    },
+    "eyes": "verdes",
+    "clothing": {
+      "outer": "jaqueta verde",
+      "inner": "camiseta de algodão",
+      "lower": "calça cargo",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Ferreiro"
+    }
+  },
+  "behavior": {
+    "temperament": "reservado",
+    "fear": "isolamento",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Ferreiro"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_27",
+      "npc_33"
+    ]
+  },
+  "quest": {
+    "hook": "forja uma chave misteriosa",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
