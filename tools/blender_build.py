@@ -35,11 +35,28 @@ for p in sorted((root/'world/buildings').glob('*.json')):
     d=json.loads(p.read_text())
     wood=material('Weathered wood',(.32,.22,.13))
     roof=material('Roof',(.12,.13,.14))
-    shape('Floor',(0,0,.1),(8,10,.2),wood)
-    for x in (-4,4):shape('Side wall',(x,0,1.5),(.18,10,3),wood)
-    shape('Rear wall',(0,5,1.5),(8,.18,3),wood)
-    for x in (-2.5,2.5):shape('Front wall',(x,-5,1.5),(3,.18,3),wood)
-    shape('Roof',(0,0,3.15),(8.5,10.5,.25),roof)
+    w,l=map(float,d.get('footprint_m',[8,10]))
+    h=float(d.get('ceiling_height_m',2.7))
+    t=float(d.get('wall_thickness_m',.2))
+    door=d.get('openings',{}).get('front_door',{})
+    dw=float(door.get('width_m',.9))
+    dh=min(h,float(door.get('height_m',2.1)))
+    floors=int(d.get('floors',1))
+    for level in range(floors):
+        z=level*h
+        shape('Floor',(0,0,z+.1),(w,l,.2),wood)
+        for x in (-w/2,w/2):shape('Side wall',(x,0,z+h/2),(t,l,h),wood)
+        shape('Rear wall',(0,l/2,z+h/2),(w,t,h),wood)
+        for x in (-(w+dw)/4,(w+dw)/4):
+            shape('Front wall',(x,-l/2,z+h/2),((w-dw)/2,t,h),wood)
+        if h>dh:shape('Door lintel',(0,-l/2,z+(h+dh)/2),(dw,t,h-dh),wood)
+    roof_data=d.get('exterior',{}).get('roof',{})
+    pitch=math.radians(float(roof_data.get('pitch_deg',30)))
+    over=float(roof_data.get('overhang_m',.35))
+    half=w/2+over
+    for sign in (-1,1):
+        panel=shape('Roof slope',(sign*half/2,0,h*floors+half*math.tan(pitch)/2),(half/math.cos(pitch),l+2*over,.18),roof)
+        panel.rotation_euler.y=sign*pitch
     save(p,'buildings')
 for category in ('protagonists','npcs','monsters'):
     for p in sorted((root/'characters'/category).glob('*.json')):
