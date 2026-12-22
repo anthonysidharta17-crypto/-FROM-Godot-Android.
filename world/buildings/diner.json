@@ -1,0 +1,193 @@
+{
+  "id": "diner",
+  "name": "Restaurante",
+  "position_m": [
+    24,
+    0,
+    40
+  ],
+  "footprint_m": [
+    14,
+    10
+  ],
+  "floors": 1,
+  "wall": {
+    "thickness_m": 0.2,
+    "height_m": 3,
+    "material": "alvenaria com reboco envelhecido",
+    "collision": true
+  },
+  "roof": {
+    "type": "gable",
+    "pitch_deg": 30
+  },
+  "rooms": [
+    {
+      "id": "room_0",
+      "name": "salão",
+      "rect_m": [
+        0,
+        0,
+        3.5,
+        10
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_1",
+      "name": "cozinha",
+      "rect_m": [
+        3.5,
+        0,
+        3.5,
+        10
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_2",
+      "name": "despensa",
+      "rect_m": [
+        7,
+        0,
+        3.5,
+        10
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_3",
+      "name": "banheiro",
+      "rect_m": [
+        10.5,
+        0,
+        3.5,
+        10
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    }
+  ],
+  "furniture": [
+    {
+      "id": "diner_f0",
+      "type": "mesa",
+      "room_id": "room_0",
+      "position_local_m": [
+        1.75,
+        0,
+        2
+      ],
+      "interactive": false,
+      "container_profile": null
+    },
+    {
+      "id": "diner_f1",
+      "type": "cadeira",
+      "room_id": "room_1",
+      "position_local_m": [
+        5.25,
+        0,
+        2
+      ],
+      "interactive": false,
+      "container_profile": null
+    },
+    {
+      "id": "diner_f2",
+      "type": "geladeira",
+      "room_id": "room_2",
+      "position_local_m": [
+        8.75,
+        0,
+        2
+      ],
+      "interactive": true,
+      "container_profile": "standard"
+    },
+    {
+      "id": "diner_f3",
+      "type": "armário",
+      "room_id": "room_3",
+      "position_local_m": [
+        12.25,
+        0,
+        2
+      ],
+      "interactive": true,
+      "container_profile": "standard"
+    },
+    {
+      "id": "diner_f4",
+      "type": "fogão",
+      "room_id": "room_0",
+      "position_local_m": [
+        1.75,
+        0,
+        2
+      ],
+      "interactive": false,
+      "container_profile": null
+    }
+  ],
+  "exterior_door": {
+    "width_m": 1.1,
+    "height_m": 2.1,
+    "lockable": true
+  },
+  "windows": {
+    "width_m": 1.2,
+    "height_m": 1.1,
+    "sill_m": 1,
+    "openable": true
+  },
+  "assets": {
+    "format": "glb",
+    "pbr": true,
+    "collision": true,
+    "navmesh": true
+  }
+}
