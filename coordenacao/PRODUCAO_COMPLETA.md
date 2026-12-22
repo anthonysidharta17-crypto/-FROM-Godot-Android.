@@ -1,0 +1,18 @@
+# Manual mestre de produção — Cidade Sem Saída
+## Escopo e prioridade
+Este documento substitui limites anteriores de dois jogadores: campanha solo ou cooperativa local de 2–3 jogadores, sem internet. Não considerar arquivos JSON existentes como assets ou funcionalidades finalizadas. Auditar todos os arquivos, corrigir conflitos de coordenadas e referências, manter IDs estáveis. Não incluir fome, sede ou higiene obrigatórias. Produzir conteúdo original inspirado no gênero, sem copiar personagens, diálogos ou identidade visual da série.
+## Inventário de produção
+- 4 protagonistas selecionáveis, 40 NPCs humanos, 32 monstros humanoides, 21 construções, 8 veículos, 6 armas, 9 regiões externas: fichas existentes são ponto de partida, não aprovação final.
+- Para cada entidade criar arquivo individual com ID, nome, dimensões em metros, coordenadas, orientação, materiais PBR, cores, desgaste, variantes, colisões, LOD, dependências, sons, animações, interações, estados persistentes e critérios de teste.
+- Para cada NPC: rosto com parâmetros individuais, corpo, cabelo, roupa em camadas, voz, história, personalidade, relações direcionais com demais moradores, rotina por horário, objetivos, memória de testemunhas, diálogos por estado, missão e caminho alternativo após morte. Sem poderes nos humanos.
+- Para cada monstro: aparência humana e transformação original, voz, tática, alvos, conhecimento narrativo, cooperação, caminhada sem corrida, ataque com contato sincronizado, proteção por talismã, recuperação após Cryon-X.
+- Para cada edifício: planta em escala, paredes com espessura, piso, teto, portas com pivô, janelas, circulação, mobiliário individual por cômodo, objetos visíveis e inventários persistentes. Revisar plantas preliminares em faixas e garantir acesso a todos os cômodos.
+- Para cada móvel: medidas, material, posição, prateleiras, dobradiças, puxadores, colisão, abertura, som, conteúdo inicial, UI, transferência atômica, estado vazio. Espelhos refletem personagem; roupas vestíveis; interruptores, torneiras, fogões, camas, rádio e TV interativos.
+- Para cada região: relevo, limites, trilhas, conexões, vegetação, água, pontos de interesse, navegação, colisão, áudio, iluminação, mapa de descoberta. Túneis com grafo de segmentos, comprimentos, largura, altura, bifurcações, entradas e saídas; estrada principal em loop imperceptível, demais trilhas sem loop.
+- Veículos: modelo interior/exterior, rodas, suspensão, portas, porta-malas, motor, combustível, bateria, danos, reparos, assentos e animações. Veículo inicial suporta três protagonistas. Armas: modelos, materiais, empunhadura, animação, efeitos, munição e regras de dano fictício.
+- História: expandir seis capítulos em cenas, diálogos originais, missões dos 40 NPCs, escolhas, consequências, pistas alternativas e finais. Corvos somente na chegada e presságios trágicos roteirizados.
+- UI: menu, seleção de personagem, sala, carregamento, configurações, HUD, mapa, diário, inventário, recipientes, roupas, diálogos, pausa, morte. Controles touch, escala adaptável, legendas brancas com contorno preto sem barra.
+## Documentos especializados
+AUDIO.md, ILUMINACAO.md, TEXTURAS.md, ANIMACOES.md, CINEMATICAS.md, COOPERATIVO.md. Aplicar em conjunto.
+## Entrega
+Importar no Godot 4, validar referências, criar cenas reais, implementar lógica, testar solo e 2/3 jogadores, testar Android físico, gerar APK assinado de teste. Não marcar concluído sem evidência. Registrar arquivos, testes, falhas e dependências. Priorizar desempenho móvel com níveis gráficos. Claude é destinatário da especificação; nenhuma execução externa é presumida.
