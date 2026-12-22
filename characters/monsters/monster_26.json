@@ -1,0 +1,75 @@
+{
+  "id": "monster_26",
+  "name": "O Alfaiate",
+  "appearance": {
+    "clothing": "colete marrom",
+    "hair": "ondulado",
+    "height_cm": 179,
+    "face": {
+      "jaw_width": 0.78,
+      "eye_spacing": 0.48,
+      "lip_fullness": 0.5900000000000001
+    },
+    "human_form": "aparência humana convincente"
+  },
+  "behavior": {
+    "tactic": "oferece roupa",
+    "walk_speed": 1.6,
+    "can_run": false,
+    "can_enter_protected_shelter": false,
+    "can_speak": true,
+    "can_coordinate": true,
+    "knowledge": "fatos registrados no estado narrativo",
+    "states": [
+      "wander",
+      "observe",
+      "lure",
+      "approach",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ],
+    "dialogue": {
+      "lure": "Sei exatamente sua medida.",
+      "refused": "Ainda temos tempo.",
+      "retreat": "Vou voltar."
+    }
+  },
+  "deformation": {
+    "signature": "dedos finos alongados",
+    "duration_seconds": 1.7,
+    "blend_shapes": {
+      "jaw_open": 0.75,
+      "brow_down": 0.4,
+      "smile_left": 0.6,
+      "smile_right": 0.7000000000000001
+    },
+    "claws_extend": true,
+    "teeth_reveal": true,
+    "restore_on_recovery": true
+  },
+  "ability": {
+    "id": "psychological_lure",
+    "effect": "oferece roupa"
+  },
+  "combat": {
+    "stun_seconds": 15,
+    "regenerates": true,
+    "grab_requires_contact": true
+  },
+  "assets": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "face_schema": "res://characters/face_schema.json",
+    "animations": [
+      "walk",
+      "idle",
+      "talk",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ]
+  }
+}
