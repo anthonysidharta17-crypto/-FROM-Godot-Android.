@@ -1,0 +1,59 @@
+{
+  "id": "npc_17",
+  "name": "Otávio",
+  "profession": "Pedreiro",
+  "age": 46,
+  "appearance": {
+    "height_cm": 187,
+    "hair": {
+      "style": "cacheado preso",
+      "color": "castanho"
+    },
+    "eyes": "castanhos",
+    "distinguishing_feature": "sardas",
+    "clothing": {
+      "outer": "casaco marrom",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça cargo",
+      "footwear": "botas",
+      "accessory": "equipamento de Pedreiro"
+    }
+  },
+  "story": "encontrou uma parede oca sob uma casa",
+  "behavior": {
+    "temperament": "cooperativo",
+    "fear": "escuridão",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Pedreiro"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_18",
+      "npc_24"
+    ]
+  },
+  "quest": {
+    "hook": "encontrou uma parede oca sob uma casa",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
