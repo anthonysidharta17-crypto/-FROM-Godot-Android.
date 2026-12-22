@@ -1,0 +1,58 @@
+{
+  "id": "npc_28",
+  "name": "Bruno",
+  "profession": "Bombeiro",
+  "age": 54,
+  "story": "resgatou alguém que negou conhecê-lo",
+  "appearance": {
+    "height_cm": 164,
+    "hair": {
+      "style": "raspado",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "clothing": {
+      "outer": "casaco cinza",
+      "inner": "camiseta de algodão",
+      "lower": "jeans",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Bombeiro"
+    }
+  },
+  "behavior": {
+    "temperament": "desconfiado",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Bombeiro"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_29",
+      "npc_35"
+    ]
+  },
+  "quest": {
+    "hook": "resgatou alguém que negou conhecê-lo",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
