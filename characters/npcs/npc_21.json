@@ -1,0 +1,58 @@
+{
+  "id": "npc_21",
+  "name": "Tiago",
+  "profession": "Rádio-operador",
+  "age": 45,
+  "story": "recebe sinais de uma estação desconhecida",
+  "appearance": {
+    "height_cm": 159,
+    "hair": {
+      "style": "curto ondulado",
+      "color": "castanho"
+    },
+    "eyes": "castanhos",
+    "clothing": {
+      "outer": "casaco marrom",
+      "inner": "camiseta de algodão",
+      "lower": "calça de trabalho",
+      "footwear": "botas",
+      "accessory": "equipamento de Rádio-operador"
+    }
+  },
+  "behavior": {
+    "temperament": "reservado",
+    "fear": "escuridão",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Rádio-operador"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_22",
+      "npc_28"
+    ]
+  },
+  "quest": {
+    "hook": "recebe sinais de uma estação desconhecida",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
