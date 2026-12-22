@@ -1,0 +1,14 @@
+{
+  "id": "main_road_loop",
+  "scope": "main_exit_road_only",
+  "intro_minimum_passes": 3,
+  "transition": "continuous scenery with hidden world wrap",
+  "preserve": [
+    "vehicle_velocity",
+    "passenger_positions",
+    "heading",
+    "world_time"
+  ],
+  "forest_paths_loop": false,
+  "after_intro": true
+}
