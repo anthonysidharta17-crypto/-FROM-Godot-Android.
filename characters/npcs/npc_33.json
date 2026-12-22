@@ -1,0 +1,58 @@
+{
+  "id": "npc_33",
+  "name": "Giovana",
+  "profession": "Arquiteta",
+  "age": 49,
+  "story": "mede casas que mudam de tamanho",
+  "appearance": {
+    "height_cm": 183,
+    "hair": {
+      "style": "raspado",
+      "color": "castanho"
+    },
+    "eyes": "castanhos",
+    "clothing": {
+      "outer": "casaco marrom",
+      "inner": "camiseta de algodão",
+      "lower": "calça de trabalho",
+      "footwear": "botas",
+      "accessory": "equipamento de Arquiteta"
+    }
+  },
+  "behavior": {
+    "temperament": "desconfiado",
+    "fear": "escuridão",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Arquiteta"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_34",
+      "npc_40"
+    ]
+  },
+  "quest": {
+    "hook": "mede casas que mudam de tamanho",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
