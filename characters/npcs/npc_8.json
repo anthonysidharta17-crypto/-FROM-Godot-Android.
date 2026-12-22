@@ -1,0 +1,59 @@
+{
+  "id": "npc_8",
+  "name": "Fernanda",
+  "profession": "Costureira",
+  "age": 27,
+  "appearance": {
+    "height_cm": 160,
+    "hair": {
+      "style": "raspado",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "distinguishing_feature": "olheiras",
+    "clothing": {
+      "outer": "casaco azul marinho",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça cargo",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Costureira"
+    }
+  },
+  "story": "costura nomes de desaparecidos dentro de casacos",
+  "behavior": {
+    "temperament": "desconfiado",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Costureira"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_9",
+      "npc_15"
+    ]
+  },
+  "quest": {
+    "hook": "costura nomes de desaparecidos dentro de casacos",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
