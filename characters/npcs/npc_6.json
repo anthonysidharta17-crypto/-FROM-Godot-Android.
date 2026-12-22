@@ -1,0 +1,59 @@
+{
+  "id": "npc_6",
+  "name": "Diana",
+  "profession": "Professora",
+  "age": 57,
+  "appearance": {
+    "height_cm": 174,
+    "hair": {
+      "style": "curto ondulado",
+      "color": "preto"
+    },
+    "eyes": "verdes",
+    "distinguishing_feature": "cicatriz discreta na sobrancelha",
+    "clothing": {
+      "outer": "casaco bege",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça de trabalho",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Professora"
+    }
+  },
+  "story": "organiza aulas para impedir que crianças esqueçam o mundo exterior",
+  "behavior": {
+    "temperament": "reservado",
+    "fear": "isolamento",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Professora"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_7",
+      "npc_13"
+    ]
+  },
+  "quest": {
+    "hook": "organiza aulas para impedir que crianças esqueçam o mundo exterior",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
