@@ -1,0 +1,64 @@
+{
+  "id": "marina",
+  "name": "Marina",
+  "age": 31,
+  "role": "Jornalista",
+  "story": "investigava desaparecimentos na região e encontrou nomes repetidos em arquivos antigos",
+  "appearance": {
+    "height_cm": 170,
+    "hair": "ondulado escuro até os ombros",
+    "eyes": "castanhos",
+    "clothes": "jaqueta marrom, blusa vinho, jeans, tênis",
+    "face": {
+      "face_width": 0.48,
+      "jaw_width": 0.42,
+      "chin_length": 0.48,
+      "cheekbone_height": 0.65,
+      "nose_width": 0.39,
+      "nose_length": 0.5,
+      "eye_spacing": 0.55,
+      "eye_size": 0.57,
+      "brow_height": 0.55,
+      "lip_fullness": 0.58,
+      "ear_size": 0.45
+    }
+  },
+  "behavior": {
+    "personality": "observadora, questionadora",
+    "fear": "esquecer uma testemunha",
+    "dialogue": {
+      "arrival": "Alguém precisa registrar isso.",
+      "night": "Precisamos encontrar abrigo.",
+      "injured": "Preciso de ajuda.",
+      "coop": "Vamos juntos."
+    }
+  },
+  "skill": {
+    "id": "investigação",
+    "level": 1,
+    "cooldown_seconds": 30,
+    "requires_resources": true
+  },
+  "stats": {
+    "health": 100,
+    "stamina": 100,
+    "walk_speed": 3.5,
+    "run_speed": 5.5
+  },
+  "assets": {
+    "rig": "humanoid",
+    "face_schema": "res://characters/face_schema.json",
+    "clothing_separate": true,
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "crouch",
+      "interact",
+      "injured",
+      "grabbed",
+      "escape",
+      "talk"
+    ]
+  }
+}
