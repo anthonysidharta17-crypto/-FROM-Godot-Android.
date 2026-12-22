@@ -1,0 +1,59 @@
+{
+  "id": "npc_20",
+  "name": "Sofia",
+  "profession": "Jardineira",
+  "age": 23,
+  "appearance": {
+    "height_cm": 184,
+    "hair": {
+      "style": "curto grisalho",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "distinguishing_feature": "nariz assimétrico",
+    "clothing": {
+      "outer": "casaco cinza",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça cargo",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Jardineira"
+    }
+  },
+  "story": "cultiva flores perto de um portal",
+  "behavior": {
+    "temperament": "metódico",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Jardineira"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_21",
+      "npc_27"
+    ]
+  },
+  "quest": {
+    "hook": "cultiva flores perto de um portal",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
