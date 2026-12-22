@@ -1,0 +1,37 @@
+{
+  "id": "car06",
+  "name": "sedã cinza",
+  "position_m": [
+    132,
+    0,
+    -5
+  ],
+  "working": false,
+  "fuel_percent": 0,
+  "battery_percent": 0,
+  "engine_condition": 20,
+  "repairable": true,
+  "repair_requirements": [
+    "repair_kit",
+    "battery"
+  ],
+  "seats": 4,
+  "doors_interactive": true,
+  "trunk": {
+    "id": "car06_trunk",
+    "contents": {
+      "scrap": 2
+    }
+  },
+  "map": {
+    "initially_hidden": true,
+    "reveal_condition": "inspect_vehicle"
+  },
+  "assets": {
+    "format": "glb",
+    "separate_wheels": true,
+    "door_pivots": true,
+    "interior": true
+  },
+  "script": "res://scripts/vehicle.gd"
+}
