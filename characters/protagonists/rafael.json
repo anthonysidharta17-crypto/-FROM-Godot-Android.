@@ -1,0 +1,64 @@
+{
+  "id": "rafael",
+  "name": "Rafael",
+  "age": 35,
+  "role": "Explorador",
+  "story": "buscava uma trilha desaparecida dos mapas; guarda uma bússola herdada",
+  "appearance": {
+    "height_cm": 184,
+    "hair": "curto castanho, barba curta",
+    "eyes": "verdes",
+    "clothes": "jaqueta impermeável ocre, calça de trilha, botas",
+    "face": {
+      "face_width": 0.57,
+      "jaw_width": 0.64,
+      "chin_length": 0.65,
+      "cheekbone_height": 0.52,
+      "nose_width": 0.61,
+      "nose_length": 0.64,
+      "eye_spacing": 0.44,
+      "eye_size": 0.45,
+      "brow_height": 0.38,
+      "lip_fullness": 0.38,
+      "ear_size": 0.6
+    }
+  },
+  "behavior": {
+    "personality": "curioso, cauteloso",
+    "fear": "perder a referência espacial",
+    "dialogue": {
+      "arrival": "Essa árvore não estava aqui ontem.",
+      "night": "Precisamos encontrar abrigo.",
+      "injured": "Preciso de ajuda.",
+      "coop": "Vamos juntos."
+    }
+  },
+  "skill": {
+    "id": "orientação",
+    "level": 1,
+    "cooldown_seconds": 30,
+    "requires_resources": true
+  },
+  "stats": {
+    "health": 100,
+    "stamina": 100,
+    "walk_speed": 3.5,
+    "run_speed": 5.5
+  },
+  "assets": {
+    "rig": "humanoid",
+    "face_schema": "res://characters/face_schema.json",
+    "clothing_separate": true,
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "crouch",
+      "interact",
+      "injured",
+      "grabbed",
+      "escape",
+      "talk"
+    ]
+  }
+}
