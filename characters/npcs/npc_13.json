@@ -1,0 +1,59 @@
+{
+  "id": "npc_13",
+  "name": "Kevin",
+  "profession": "Mensageiro",
+  "age": 62,
+  "appearance": {
+    "height_cm": 179,
+    "hair": {
+      "style": "raspado",
+      "color": "castanho"
+    },
+    "eyes": "castanhos",
+    "distinguishing_feature": "olheiras",
+    "clothing": {
+      "outer": "casaco vinho",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "jeans",
+      "footwear": "botas",
+      "accessory": "equipamento de Mensageiro"
+    }
+  },
+  "story": "entregou uma carta que ninguém admite ter escrito",
+  "behavior": {
+    "temperament": "desconfiado",
+    "fear": "escuridão",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Mensageiro"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_14",
+      "npc_20"
+    ]
+  },
+  "quest": {
+    "hook": "entregou uma carta que ninguém admite ter escrito",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
