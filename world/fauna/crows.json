@@ -1,0 +1,18 @@
+{
+  "id": "crows",
+  "role": "narrative_omen",
+  "ambient_spawn": false,
+  "events": [
+    "fallen_tree_arrival",
+    "major_tragedy_foreshadowing"
+  ],
+  "behavior": [
+    "perch",
+    "watch",
+    "call",
+    "take_flight"
+  ],
+  "spawn_requires_story_event": true,
+  "repeat_cooldown_game_hours": 24,
+  "never_attack_player": true
+}
