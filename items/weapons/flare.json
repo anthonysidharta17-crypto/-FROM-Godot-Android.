@@ -1,0 +1,34 @@
+{
+  "id": "flare",
+  "name": "Sinalizador",
+  "appearance": "lançador fictício vermelho desgastado",
+  "gameplay": {
+    "capacity": 1,
+    "ammo_id": "flare_charge",
+    "monster_stun_seconds": 0,
+    "damage_game_units": 0,
+    "monster_permanent_kill": false,
+    "requires_inventory": true,
+    "requires_animation_event": true,
+    "server_authoritative": true,
+    "consume_ammo": true,
+    "role": "iluminação e sinalização"
+  },
+  "assets": {
+    "format": "glb",
+    "pbr": true,
+    "first_person_grip_socket": true,
+    "third_person_grip_socket": true,
+    "animations": [
+      "equip",
+      "idle",
+      "use",
+      "reload"
+    ],
+    "audio": [
+      "equip",
+      "use"
+    ],
+    "lods": 3
+  }
+}
