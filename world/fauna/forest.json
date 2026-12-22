@@ -1,0 +1,12 @@
+{
+  "ambient_animals": [
+    "small_birds",
+    "rabbits",
+    "deer"
+  ],
+  "density": "low",
+  "avoid_monsters": true,
+  "avoid_players": true,
+  "hunting_system": false,
+  "crows_excluded_from_ambient": true
+}
