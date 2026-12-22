@@ -1,0 +1,147 @@
+{
+  "id": "warehouse",
+  "name": "Depósito",
+  "position_m": [
+    144,
+    0,
+    -30
+  ],
+  "footprint_m": [
+    18,
+    14
+  ],
+  "floors": 1,
+  "wall": {
+    "thickness_m": 0.2,
+    "height_m": 3,
+    "material": "alvenaria com reboco envelhecido",
+    "collision": true
+  },
+  "roof": {
+    "type": "gable",
+    "pitch_deg": 30
+  },
+  "rooms": [
+    {
+      "id": "room_0",
+      "name": "recebimento",
+      "rect_m": [
+        0,
+        0,
+        6,
+        14
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_1",
+      "name": "estoque",
+      "rect_m": [
+        6,
+        0,
+        6,
+        14
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_2",
+      "name": "escritório",
+      "rect_m": [
+        12,
+        0,
+        6,
+        14
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    }
+  ],
+  "furniture": [
+    {
+      "id": "warehouse_f0",
+      "type": "caixa",
+      "room_id": "room_0",
+      "position_local_m": [
+        3,
+        0,
+        2
+      ],
+      "interactive": true,
+      "container_profile": "standard"
+    },
+    {
+      "id": "warehouse_f1",
+      "type": "estante",
+      "room_id": "room_1",
+      "position_local_m": [
+        9,
+        0,
+        2
+      ],
+      "interactive": true,
+      "container_profile": "standard"
+    },
+    {
+      "id": "warehouse_f2",
+      "type": "armário",
+      "room_id": "room_2",
+      "position_local_m": [
+        15,
+        0,
+        2
+      ],
+      "interactive": true,
+      "container_profile": "standard"
+    }
+  ],
+  "exterior_door": {
+    "width_m": 1.1,
+    "height_m": 2.1,
+    "lockable": true
+  },
+  "windows": {
+    "width_m": 1.2,
+    "height_m": 1.1,
+    "sill_m": 1,
+    "openable": true
+  },
+  "assets": {
+    "format": "glb",
+    "pbr": true,
+    "collision": true,
+    "navmesh": true
+  }
+}
