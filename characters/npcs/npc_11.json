@@ -1,0 +1,59 @@
+{
+  "id": "npc_11",
+  "name": "Igor",
+  "profession": "Mecânico",
+  "age": 48,
+  "appearance": {
+    "height_cm": 157,
+    "hair": {
+      "style": "curto ondulado",
+      "color": "grisalho"
+    },
+    "eyes": "azuis",
+    "distinguishing_feature": "cicatriz discreta na sobrancelha",
+    "clothing": {
+      "outer": "casaco azul petróleo",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça cargo",
+      "footwear": "botas",
+      "accessory": "equipamento de Mecânico"
+    }
+  },
+  "story": "reconheceu o próprio carro no cemitério antes de chegar lá",
+  "behavior": {
+    "temperament": "reservado",
+    "fear": "perder suprimentos",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Mecânico"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_12",
+      "npc_18"
+    ]
+  },
+  "quest": {
+    "hook": "reconheceu o próprio carro no cemitério antes de chegar lá",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
