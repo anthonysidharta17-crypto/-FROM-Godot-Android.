@@ -1,0 +1,2 @@
+# Auditoria Claude
+Executar `godot --headless --path . --editor --import` e `godot --headless --path . --script res://tests/catalog_test.gd`. Os comandos ainda não foram executados. Revisar integração de cenas, controle mobile, autoridade de rede, salvamento, IA, colisões, assets e licenças. Scripts de diálogo, missões, veículos, abrigos e portais são componentes iniciais não integrados; não equivalem a módulos completos. Priorizar uma cena jogável com personagem, câmera e interface, depois expansão de conteúdo e validação Android.
