@@ -1,0 +1,35 @@
+{
+  "standard": {
+    "capacity_slots": 12,
+    "interaction_distance_m": 2,
+    "animation": "hinged_open",
+    "persist": true
+  },
+  "kitchen": {
+    "initial_contents": {
+      "canned_food": 2,
+      "water_bottle": 1
+    }
+  },
+  "medical": {
+    "initial_contents": {
+      "bandage": 3,
+      "antiseptic": 1
+    }
+  },
+  "tools": {
+    "initial_contents": {
+      "repair_kit": 1,
+      "flashlight": 1
+    }
+  },
+  "wardrobe": {
+    "initial_contents": {
+      "shirt": 1,
+      "coat": 1
+    }
+  },
+  "empty": {
+    "initial_contents": {}
+  }
+}
