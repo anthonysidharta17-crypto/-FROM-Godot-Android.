@@ -1,0 +1,75 @@
+{
+  "id": "monster_10",
+  "name": "O Fazendeiro",
+  "appearance": {
+    "clothing": "macacão de trabalho",
+    "hair": "ondulado",
+    "height_cm": 172,
+    "face": {
+      "jaw_width": 0.8,
+      "eye_spacing": 0.46,
+      "lip_fullness": 0.59
+    },
+    "human_form": "aparência humana convincente, sem deformação em repouso"
+  },
+  "behavior": {
+    "tactic": "oferece alimento",
+    "walk_speed": 1.6,
+    "can_run": false,
+    "can_enter_protected_shelter": false,
+    "can_speak": true,
+    "can_coordinate": true,
+    "knowledge": "somente fatos registrados no estado narrativo",
+    "states": [
+      "wander",
+      "observe",
+      "lure",
+      "approach",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ],
+    "dialogue": {
+      "lure": "Trouxe comida para vocês.",
+      "refused": "Eu posso esperar.",
+      "retreat": "Até amanhã."
+    }
+  },
+  "deformation": {
+    "signature": "nariz retraído",
+    "duration_seconds": 1.8,
+    "blend_shapes": {
+      "jaw_open": 0.8,
+      "brow_down": 0.6,
+      "smile_left": 0.7,
+      "smile_right": 0.7
+    },
+    "claws_extend": true,
+    "teeth_reveal": true,
+    "restore_on_recovery": true
+  },
+  "ability": {
+    "id": "psychological_lure",
+    "effect": "oferece alimento"
+  },
+  "combat": {
+    "stun_seconds": 15,
+    "regenerates": true,
+    "grab_requires_contact": true
+  },
+  "assets": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "face_schema": "res://characters/face_schema.json",
+    "animations": [
+      "walk",
+      "idle",
+      "talk",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ]
+  }
+}
