@@ -30,6 +30,14 @@ func _ready():
 		if entry.id == "colonia":
 			w = 24.0
 			l = 18.0
+		var asset = "res://assets/generated/buildings/%s.glb" % entry.id
+		if ResourceLoader.exists(asset):
+			var building = load(asset).instantiate()
+			add_child(building)
+			building.position = pos
+			building.rotation.y = PI if pos.z < 0 else 0.0
+			add_model_collisions(building)
+			continue
 		var wall = Color(0.44,0.36,0.26)
 		for sign_value in [-1,1]:
 			box(pos+Vector3(sign_value*w/2,1.5,0),Vector3(0.2,3,l),wall,true)
@@ -40,6 +48,12 @@ func _ready():
 	player = preload("res://scenes/player.tscn").instantiate()
 	add_child(player)
 	player.position = Vector3(0,1.1,0)
+	var hero_path = "res://assets/generated/protagonists/lucas.glb"
+	if ResourceLoader.exists(hero_path):
+		var hero = load(hero_path).instantiate()
+		player.add_child(hero)
+		hero.position.y = -1.0
+		player.get_node("Placeholder").hide()
 	camera = Camera3D.new()
 	add_child(camera)
 	camera.current = true
@@ -65,6 +79,12 @@ func _ready():
 		else:
 			button.button_down.connect(func(): held[key] = true)
 			button.button_up.connect(func(): held.erase(key))
+func add_model_collisions(node: Node):
+	if node is MeshInstance3D:
+		node.create_trimesh_collision()
+	for child in node.get_children():
+		if child is Node3D and not child is StaticBody3D:
+			add_model_collisions(child)
 func vec(a: Array) -> Vector3:
 	return Vector3(a[0],a[1],a[2])
 func box(pos: Vector3,size: Vector3,color: Color,solid: bool) -> Node3D:
@@ -91,6 +111,6 @@ func _physics_process(delta):
 		return
 	var direction = Vector2(int(held.has("→"))-int(held.has("←")),int(held.has("↓"))-int(held.has("↑")))
 	player.set_move_input(direction)
-	var target = player.global_position + Vector3(0,5,8)
+	var target = player.global_position + Vector3(0,2.7,4.5)
 	camera.global_position = camera.global_position.lerp(target,1.0-exp(-8.0*delta))
 	camera.look_at(player.global_position+Vector3(0,0.5,0))
