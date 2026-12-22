@@ -4,6 +4,11 @@ on:
   push:
     paths:
       - 'tools/blender_build.py'
+      - 'scripts/**'
+      - 'scenes/**'
+      - 'world/**'
+      - 'characters/**'
+      - 'project.godot'
       - '.github/workflows/blender-assets.yml'
 permissions:
   contents: read
