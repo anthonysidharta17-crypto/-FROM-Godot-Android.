@@ -1,0 +1,130 @@
+{
+  "id": "h09",
+  "name": "Casa de Gabriel",
+  "owner": "Gabriel",
+  "position_m": [
+    48,
+    0,
+    -12
+  ],
+  "footprint_m": [
+    8,
+    11
+  ],
+  "floors": 1,
+  "ceiling_height_m": 2.7,
+  "foundation_height_m": 0.35,
+  "wall_thickness_m": 0.2,
+  "exterior": {
+    "material": "madeira escura",
+    "roof": {
+      "type": "gable",
+      "pitch_deg": 35,
+      "overhang_m": 0.45,
+      "material": "telha envelhecida"
+    },
+    "porch": {
+      "width_m": 5.6,
+      "depth_m": 1.8
+    },
+    "weathering": "umidade na base, pintura descascada, madeira irregular"
+  },
+  "interior": {
+    "rooms": [
+      {
+        "id": "living",
+        "rect_normalized": [
+          0,
+          0,
+          0.55,
+          0.55
+        ],
+        "furniture": [
+          "sofá",
+          "mesa",
+          "luminária"
+        ]
+      },
+      {
+        "id": "kitchen",
+        "rect_normalized": [
+          0.55,
+          0,
+          0.45,
+          0.55
+        ],
+        "furniture": [
+          "pia",
+          "fogão",
+          "armário"
+        ]
+      },
+      {
+        "id": "bedroom",
+        "rect_normalized": [
+          0,
+          0.55,
+          0.65,
+          0.45
+        ],
+        "furniture": [
+          "cama",
+          "guarda-roupa"
+        ]
+      },
+      {
+        "id": "bath",
+        "rect_normalized": [
+          0.65,
+          0.55,
+          0.35,
+          0.45
+        ],
+        "furniture": [
+          "vaso",
+          "pia",
+          "chuveiro"
+        ]
+      }
+    ],
+    "coordinates": "normalized footprint from southwest corner"
+  },
+  "openings": {
+    "front_door": {
+      "width_m": 0.9,
+      "height_m": 2.1,
+      "faces_road": true,
+      "lockable": true
+    },
+    "windows": {
+      "width_m": 1.1,
+      "height_m": 1.2,
+      "sill_m": 0.9,
+      "openable": true,
+      "breakable": false
+    }
+  },
+  "logic": {
+    "shelter_script": "res://scripts/shelter.gd",
+    "talisman_socket": true,
+    "requires_closed_openings": true,
+    "navmesh": true,
+    "collision": "static walls, interactive doors",
+    "persistent_state": [
+      "door_open",
+      "window_open",
+      "protected_by_talisman",
+      "loot"
+    ]
+  },
+  "assets": {
+    "format": "glb",
+    "pbr": [
+      "albedo",
+      "normal",
+      "roughness"
+    ],
+    "lods": 3,
+    "interior_separate": true
+  }
+}
