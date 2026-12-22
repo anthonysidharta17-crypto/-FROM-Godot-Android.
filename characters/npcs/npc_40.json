@@ -1,0 +1,58 @@
+{
+  "id": "npc_40",
+  "name": "Nelson",
+  "profession": "Marceneiro",
+  "age": 58,
+  "story": "constrói caixas para proteger pistas",
+  "appearance": {
+    "height_cm": 188,
+    "hair": {
+      "style": "curto grisalho",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "clothing": {
+      "outer": "casaco cinza",
+      "inner": "camiseta de algodão",
+      "lower": "jeans",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Marceneiro"
+    }
+  },
+  "behavior": {
+    "temperament": "metódico",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Marceneiro"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_1",
+      "npc_7"
+    ]
+  },
+  "quest": {
+    "hook": "constrói caixas para proteger pistas",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
