@@ -1,0 +1,59 @@
+{
+  "id": "npc_2",
+  "name": "Helena",
+  "profession": "Enfermeira",
+  "age": 29,
+  "appearance": {
+    "height_cm": 166,
+    "hair": {
+      "style": "cacheado preso",
+      "color": "preto"
+    },
+    "eyes": "verdes",
+    "distinguishing_feature": "sardas",
+    "clothing": {
+      "outer": "casaco verde oliva",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça cargo",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Enfermeira"
+    }
+  },
+  "story": "perdeu a bolsa médica na estrada e procura insulina",
+  "behavior": {
+    "temperament": "cooperativo",
+    "fear": "isolamento",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Enfermeira"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_3",
+      "npc_9"
+    ]
+  },
+  "quest": {
+    "hook": "perdeu a bolsa médica na estrada e procura insulina",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
