@@ -35,11 +35,11 @@ jobs:
           mkdir -p /tmp/godot-project/assets/generated
           cd blender_output
           find . -name '*.glb' -exec cp --parents '{}' /tmp/godot-project/assets/generated/ \;
-      - name: Install Godot 4.4.1
+      - name: Install Godot 4.5.1
         run: |
-          curl --fail --location --retry 3 -o /tmp/godot.zip https://github.com/godotengine/godot-builds/releases/download/4.4.1-stable/Godot_v4.4.1-stable_linux.x86_64.zip
+          curl --fail --location --retry 3 -o /tmp/godot.zip https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_linux.x86_64.zip
           unzip -q /tmp/godot.zip -d /tmp/godot-bin
-          sudo install /tmp/godot-bin/Godot_v4.4.1-stable_linux.x86_64 /usr/local/bin/godot
+          sudo install /tmp/godot-bin/Godot_v4.5.1-stable_linux.x86_64 /usr/local/bin/godot
           godot --version
       - name: Validate imported project and run smoke tests
         working-directory: /tmp/godot-project
