@@ -22,3 +22,17 @@ jobs:
           name: blender-models
           path: blender_output/
           if-no-files-found: error
+      - name: Package complete Godot project
+        run: |
+          mkdir -p /tmp/godot-project
+          git archive HEAD | tar -x -C /tmp/godot-project
+          mkdir -p /tmp/godot-project/assets/generated
+          cd blender_output
+          find . -name '*.glb' -exec cp --parents '{}' /tmp/godot-project/assets/generated/ \;
+          cd /tmp/godot-project
+          zip -qr /tmp/Um-Lugar-Para-Nunca-Mais-Esquecer.zip .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Godot-projeto-com-modelos
+          path: /tmp/Um-Lugar-Para-Nunca-Mais-Esquecer.zip
+          if-no-files-found: error
