@@ -1,6 +1,6 @@
 config_version=5
 [application]
-config/name="Cidade Sem Saída"
+config/name="Um Lugar Para Nunca Mais Esquecer"
 run/main_scene="res://scenes/main.tscn"
 [rendering]
 renderer/rendering_method="mobile"
