@@ -1,0 +1,54 @@
+{
+  "id": "junkyard",
+  "name": "Cemitério de veículos",
+  "position_m": [
+    -450,
+    0,
+    -350
+  ],
+  "extent_m": [
+    160,
+    110
+  ],
+  "areas": [
+    {
+      "id": "junkyard_0",
+      "name": "entrada",
+      "local_position_m": [
+        -32,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "junkyard_1",
+      "name": "fileiras de carros",
+      "local_position_m": [
+        0,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "junkyard_2",
+      "name": "oficina abandonada",
+      "local_position_m": [
+        32,
+        0,
+        0
+      ],
+      "discoverable": true
+    }
+  ],
+  "visual": "carros sem funcionamento",
+  "collision": true,
+  "navmesh": true,
+  "map_discovery": true,
+  "assets": {
+    "pbr": true,
+    "lods": 3
+  },
+  "persistent": true
+}
