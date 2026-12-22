@@ -1,0 +1,2 @@
+# Coordenação Claude Code
+Leia AGENTS.md e ESPECIFICACOES.md. Primeira tarefa: localizar/importar os arquivos originais do Codex, inventariar cenas, assets e scripts, registrar lacunas em issue. Implemente incrementalmente em branch própria, abra PR com testes e evidências. Consulte issues e comentários para coordenação com ChatGPT. Não sobrescreva trabalho alheio. Nenhuma execução automática está configurada.
