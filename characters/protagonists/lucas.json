@@ -1,0 +1,64 @@
+{
+  "id": "lucas",
+  "name": "Lucas",
+  "age": 32,
+  "role": "Mecânico",
+  "story": "perdeu contato com o irmão durante uma viagem; carrega uma chave do carro dele",
+  "appearance": {
+    "height_cm": 178,
+    "hair": "curto preto",
+    "eyes": "castanhos",
+    "clothes": "jaqueta de lona azul, camiseta cinza, jeans escuro, botas",
+    "face": {
+      "face_width": 0.62,
+      "jaw_width": 0.7,
+      "chin_length": 0.55,
+      "cheekbone_height": 0.48,
+      "nose_width": 0.55,
+      "nose_length": 0.6,
+      "eye_spacing": 0.49,
+      "eye_size": 0.42,
+      "brow_height": 0.45,
+      "lip_fullness": 0.4,
+      "ear_size": 0.55
+    }
+  },
+  "behavior": {
+    "personality": "impaciente com falhas, protetor",
+    "fear": "motor parado",
+    "dialogue": {
+      "arrival": "Não vou deixar ninguém para trás.",
+      "night": "Precisamos encontrar abrigo.",
+      "injured": "Preciso de ajuda.",
+      "coop": "Vamos juntos."
+    }
+  },
+  "skill": {
+    "id": "reparo",
+    "level": 1,
+    "cooldown_seconds": 30,
+    "requires_resources": true
+  },
+  "stats": {
+    "health": 100,
+    "stamina": 100,
+    "walk_speed": 3.5,
+    "run_speed": 5.5
+  },
+  "assets": {
+    "rig": "humanoid",
+    "face_schema": "res://characters/face_schema.json",
+    "clothing_separate": true,
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "crouch",
+      "interact",
+      "injured",
+      "grabbed",
+      "escape",
+      "talk"
+    ]
+  }
+}
