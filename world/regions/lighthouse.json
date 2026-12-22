@@ -1,0 +1,64 @@
+{
+  "id": "lighthouse",
+  "name": "Farol",
+  "position_m": [
+    1600,
+    0,
+    1500
+  ],
+  "extent_m": [
+    24,
+    24
+  ],
+  "areas": [
+    {
+      "id": "lighthouse_0",
+      "name": "entrada",
+      "local_position_m": [
+        -4.8,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "lighthouse_1",
+      "name": "escada",
+      "local_position_m": [
+        0,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "lighthouse_2",
+      "name": "patamar",
+      "local_position_m": [
+        4.8,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "lighthouse_3",
+      "name": "lanterna",
+      "local_position_m": [
+        -4.8,
+        0,
+        4.8
+      ],
+      "discoverable": true
+    }
+  ],
+  "visual": "torre de 28 metros",
+  "collision": true,
+  "navmesh": true,
+  "map_discovery": true,
+  "assets": {
+    "pbr": true,
+    "lods": 3
+  },
+  "persistent": true
+}
