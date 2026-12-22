@@ -1,0 +1,58 @@
+{
+  "id": "npc_35",
+  "name": "Inês",
+  "profession": "Historiadora",
+  "age": 63,
+  "story": "pesquisa nomes nas lápides",
+  "appearance": {
+    "height_cm": 169,
+    "hair": {
+      "style": "curto grisalho",
+      "color": "grisalho"
+    },
+    "eyes": "azuis",
+    "clothing": {
+      "outer": "blusão azul",
+      "inner": "camiseta de algodão",
+      "lower": "calça cargo",
+      "footwear": "botas",
+      "accessory": "equipamento de Historiadora"
+    }
+  },
+  "behavior": {
+    "temperament": "metódico",
+    "fear": "perder suprimentos",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Historiadora"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_36",
+      "npc_2"
+    ]
+  },
+  "quest": {
+    "hook": "pesquisa nomes nas lápides",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
