@@ -1,0 +1,181 @@
+{
+  "id": "school",
+  "name": "Escola",
+  "position_m": [
+    0,
+    0,
+    40
+  ],
+  "footprint_m": [
+    18,
+    12
+  ],
+  "floors": 1,
+  "wall": {
+    "thickness_m": 0.2,
+    "height_m": 3,
+    "material": "alvenaria com reboco envelhecido",
+    "collision": true
+  },
+  "roof": {
+    "type": "gable",
+    "pitch_deg": 30
+  },
+  "rooms": [
+    {
+      "id": "room_0",
+      "name": "sala de aula",
+      "rect_m": [
+        0,
+        0,
+        4.5,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_1",
+      "name": "biblioteca",
+      "rect_m": [
+        4.5,
+        0,
+        4.5,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_2",
+      "name": "diretoria",
+      "rect_m": [
+        9,
+        0,
+        4.5,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_3",
+      "name": "banheiro",
+      "rect_m": [
+        13.5,
+        0,
+        4.5,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    }
+  ],
+  "furniture": [
+    {
+      "id": "school_f0",
+      "type": "carteira",
+      "room_id": "room_0",
+      "position_local_m": [
+        2.25,
+        0,
+        2
+      ],
+      "interactive": false,
+      "container_profile": null
+    },
+    {
+      "id": "school_f1",
+      "type": "estante",
+      "room_id": "room_1",
+      "position_local_m": [
+        6.75,
+        0,
+        2
+      ],
+      "interactive": true,
+      "container_profile": "standard"
+    },
+    {
+      "id": "school_f2",
+      "type": "armário",
+      "room_id": "room_2",
+      "position_local_m": [
+        11.25,
+        0,
+        2
+      ],
+      "interactive": true,
+      "container_profile": "standard"
+    },
+    {
+      "id": "school_f3",
+      "type": "quadro",
+      "room_id": "room_3",
+      "position_local_m": [
+        15.75,
+        0,
+        2
+      ],
+      "interactive": false,
+      "container_profile": null
+    }
+  ],
+  "exterior_door": {
+    "width_m": 1.1,
+    "height_m": 2.1,
+    "lockable": true
+  },
+  "windows": {
+    "width_m": 1.2,
+    "height_m": 1.1,
+    "sill_m": 1,
+    "openable": true
+  },
+  "assets": {
+    "format": "glb",
+    "pbr": true,
+    "collision": true,
+    "navmesh": true
+  }
+}
