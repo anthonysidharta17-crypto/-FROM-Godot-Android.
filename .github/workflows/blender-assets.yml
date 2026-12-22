@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'tools/blender_build.py'
+      - 'tools/render_asset_evidence.py'
       - 'scripts/**'
       - 'scenes/**'
       - 'world/**'
@@ -16,7 +17,7 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Install Blender
@@ -27,6 +28,15 @@ jobs:
         with:
           name: blender-models
           path: blender_output/
+          if-no-files-found: error
+      - name: Render exported GLB evidence
+        run: |
+          sudo apt-get install -y xvfb xauth
+          xvfb-run -a blender -b --python-exit-code 1 --python tools/render_asset_evidence.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: visual-evidence-${{ github.sha }}
+          path: visual_evidence/
           if-no-files-found: error
       - name: Package complete Godot project
         run: |
