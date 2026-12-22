@@ -1,0 +1,75 @@
+{
+  "id": "monster_17",
+  "name": "A Fotógrafa",
+  "appearance": {
+    "clothing": "casaco xadrez, câmera antiga",
+    "hair": "curto penteado",
+    "height_cm": 162,
+    "face": {
+      "jaw_width": 0.42,
+      "eye_spacing": 0.43,
+      "lip_fullness": 0.32
+    },
+    "human_form": "aparência humana convincente"
+  },
+  "behavior": {
+    "tactic": "oferece fotografia de desaparecido",
+    "walk_speed": 1.2,
+    "can_run": false,
+    "can_enter_protected_shelter": false,
+    "can_speak": true,
+    "can_coordinate": true,
+    "knowledge": "fatos registrados no estado narrativo",
+    "states": [
+      "wander",
+      "observe",
+      "lure",
+      "approach",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ],
+    "dialogue": {
+      "lure": "Quer ver quem encontrei?",
+      "refused": "Ainda temos tempo.",
+      "retreat": "Vou voltar."
+    }
+  },
+  "deformation": {
+    "signature": "pálpebras retraídas",
+    "duration_seconds": 1.5,
+    "blend_shapes": {
+      "jaw_open": 0.65,
+      "brow_down": 0.4,
+      "smile_left": 0.5,
+      "smile_right": 0.8
+    },
+    "claws_extend": true,
+    "teeth_reveal": true,
+    "restore_on_recovery": true
+  },
+  "ability": {
+    "id": "psychological_lure",
+    "effect": "oferece fotografia de desaparecido"
+  },
+  "combat": {
+    "stun_seconds": 15,
+    "regenerates": true,
+    "grab_requires_contact": true
+  },
+  "assets": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "face_schema": "res://characters/face_schema.json",
+    "animations": [
+      "walk",
+      "idle",
+      "talk",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ]
+  }
+}
