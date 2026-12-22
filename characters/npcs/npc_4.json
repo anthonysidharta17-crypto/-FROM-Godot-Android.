@@ -1,0 +1,59 @@
+{
+  "id": "npc_4",
+  "name": "Beatriz",
+  "profession": "Cozinheira",
+  "age": 43,
+  "appearance": {
+    "height_cm": 188,
+    "hair": {
+      "style": "longo trançado",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "distinguishing_feature": "covinha",
+    "clothing": {
+      "outer": "casaco cinza",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "jeans",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Cozinheira"
+    }
+  },
+  "story": "mantém receitas da família para preservar a memória",
+  "behavior": {
+    "temperament": "impulsivo",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Cozinheira"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_5",
+      "npc_11"
+    ]
+  },
+  "quest": {
+    "hook": "mantém receitas da família para preservar a memória",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
