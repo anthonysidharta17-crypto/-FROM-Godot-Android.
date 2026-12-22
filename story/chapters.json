@@ -1,0 +1,67 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "title": "A chegada",
+      "requires": [
+        "arrival"
+      ],
+      "objectives": [
+        "conhecer Elias",
+        "encontrar abrigo"
+      ],
+      "unlock": 2
+    },
+    {
+      "id": 2,
+      "title": "Primeira noite",
+      "objectives": [
+        "testemunhar ameaça",
+        "conhecer regras"
+      ],
+      "unlock": 3
+    },
+    {
+      "id": 3,
+      "title": "Os desaparecidos",
+      "objectives": [
+        "investigar registros",
+        "encontrar pistas na floresta"
+      ],
+      "unlock": 4
+    },
+    {
+      "id": 4,
+      "title": "Sob a cidade",
+      "objectives": [
+        "descobrir entrada dos túneis",
+        "recuperar pista"
+      ],
+      "unlock": 5
+    },
+    {
+      "id": 5,
+      "title": "O povoado",
+      "objectives": [
+        "investigar cabanas",
+        "decifrar pedras"
+      ],
+      "unlock": 6
+    },
+    {
+      "id": 6,
+      "title": "O farol",
+      "objectives": [
+        "encontrar rota",
+        "resolver mistério"
+      ],
+      "endings": [
+        "retorno",
+        "permanência",
+        "saída parcial"
+      ]
+    }
+  ],
+  "fallback": "pistas persistentes quando NPC morre",
+  "no_hunger_thirst_hygiene": true
+}
