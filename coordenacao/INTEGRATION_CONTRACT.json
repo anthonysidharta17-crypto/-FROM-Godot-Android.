@@ -1,0 +1,34 @@
+{
+  "authority": "host",
+  "coop_max_players": 2,
+  "network": "local ENet",
+  "save": {
+    "shared": [
+      "world_time",
+      "quests",
+      "npc_states",
+      "relationships",
+      "containers",
+      "vehicles",
+      "map"
+    ],
+    "per_player": [
+      "position",
+      "inventory",
+      "health",
+      "character"
+    ],
+    "atomic": true
+  },
+  "assets_owner": "Claude",
+  "integration_owner": "Claude",
+  "status": "specifications not validated",
+  "acceptance": [
+    "import Godot without errors",
+    "complete intro solo and coop",
+    "save and resume both players",
+    "verify no duplicate loot",
+    "verify shelter rules",
+    "Android build and device test"
+  ]
+}
