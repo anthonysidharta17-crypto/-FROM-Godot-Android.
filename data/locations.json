@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cidade",
+    "connections": [
+      "estrada",
+      "colonia",
+      "floresta",
+      "tuneis"
+    ]
+  },
+  {
+    "id": "estrada",
+    "connections": [
+      "cidade"
+    ],
+    "loop": true
+  },
+  {
+    "id": "colonia",
+    "connections": [
+      "cidade",
+      "floresta"
+    ]
+  },
+  {
+    "id": "floresta",
+    "connections": [
+      "cidade",
+      "colonia",
+      "lago",
+      "assentamento",
+      "cemiterio",
+      "arvores_portais"
+    ]
+  },
+  {
+    "id": "lago",
+    "connections": [
+      "floresta"
+    ]
+  },
+  {
+    "id": "assentamento",
+    "connections": [
+      "floresta",
+      "lago_antigo"
+    ]
+  },
+  {
+    "id": "lago_antigo",
+    "connections": [
+      "assentamento"
+    ]
+  },
+  {
+    "id": "cemiterio",
+    "connections": [
+      "floresta"
+    ]
+  },
+  {
+    "id": "arvores_portais",
+    "connections": [
+      "floresta",
+      "farol"
+    ]
+  },
+  {
+    "id": "farol",
+    "connections": [
+      "arvores_portais"
+    ]
+  },
+  {
+    "id": "tuneis",
+    "connections": [
+      "cidade"
+    ]
+  }
+]
