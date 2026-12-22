@@ -1,0 +1,226 @@
+[
+  {
+    "id": "monster_1",
+    "name": "A Visitante",
+    "speed": 1.2,
+    "approach": "imitar familiar",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_2",
+    "name": "O Carteiro",
+    "speed": 1.3,
+    "approach": "pedir ajuda",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_3",
+    "name": "A Viúva",
+    "speed": 1.4,
+    "approach": "prometer saída",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_4",
+    "name": "O Sorridente",
+    "speed": 1.5,
+    "approach": "provocar culpa",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_5",
+    "name": "A Cantora",
+    "speed": 1.6,
+    "approach": "imitar familiar",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_6",
+    "name": "O Viajante",
+    "speed": 1.2,
+    "approach": "pedir ajuda",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_7",
+    "name": "A Enfermeira",
+    "speed": 1.3,
+    "approach": "prometer saída",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_8",
+    "name": "O Porteiro",
+    "speed": 1.4,
+    "approach": "provocar culpa",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_9",
+    "name": "A Dama",
+    "speed": 1.5,
+    "approach": "imitar familiar",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_10",
+    "name": "O Fazendeiro",
+    "speed": 1.6,
+    "approach": "pedir ajuda",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_11",
+    "name": "A Costureira",
+    "speed": 1.2,
+    "approach": "prometer saída",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_12",
+    "name": "O Pescador",
+    "speed": 1.3,
+    "approach": "provocar culpa",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_13",
+    "name": "A Professora",
+    "speed": 1.4,
+    "approach": "imitar familiar",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_14",
+    "name": "O Músico",
+    "speed": 1.5,
+    "approach": "pedir ajuda",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_15",
+    "name": "A Noiva",
+    "speed": 1.6,
+    "approach": "prometer saída",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_16",
+    "name": "O Motorista",
+    "speed": 1.2,
+    "approach": "provocar culpa",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_17",
+    "name": "A Fotógrafa",
+    "speed": 1.3,
+    "approach": "imitar familiar",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_18",
+    "name": "O Jardineiro",
+    "speed": 1.4,
+    "approach": "pedir ajuda",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_19",
+    "name": "A Comerciante",
+    "speed": 1.5,
+    "approach": "prometer saída",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_20",
+    "name": "O Lenhador",
+    "speed": 1.6,
+    "approach": "provocar culpa",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_21",
+    "name": "A Secretária",
+    "speed": 1.2,
+    "approach": "imitar familiar",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_22",
+    "name": "O Garçom",
+    "speed": 1.3,
+    "approach": "pedir ajuda",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_23",
+    "name": "A Vizinha",
+    "speed": 1.4,
+    "approach": "prometer saída",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_24",
+    "name": "O Guarda",
+    "speed": 1.5,
+    "approach": "provocar culpa",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_25",
+    "name": "A Pintora",
+    "speed": 1.6,
+    "approach": "imitar familiar",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_26",
+    "name": "O Alfaiate",
+    "speed": 1.2,
+    "approach": "pedir ajuda",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_27",
+    "name": "A Telefonista",
+    "speed": 1.3,
+    "approach": "prometer saída",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_28",
+    "name": "O Relojoeiro",
+    "speed": 1.4,
+    "approach": "provocar culpa",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_29",
+    "name": "A Bibliotecária",
+    "speed": 1.5,
+    "approach": "imitar familiar",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_30",
+    "name": "O Médico",
+    "speed": 1.6,
+    "approach": "pedir ajuda",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_31",
+    "name": "A Dançarina",
+    "speed": 1.2,
+    "approach": "prometer saída",
+    "stun_seconds": 15
+  },
+  {
+    "id": "monster_32",
+    "name": "O Estranho",
+    "speed": 1.3,
+    "approach": "provocar culpa",
+    "stun_seconds": 15
+  }
+]
