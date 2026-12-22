@@ -1,0 +1,58 @@
+{
+  "id": "npc_39",
+  "name": "Marta",
+  "profession": "Administradora",
+  "age": 51,
+  "story": "investiga acusações sobre recursos",
+  "appearance": {
+    "height_cm": 177,
+    "hair": {
+      "style": "longo trançado",
+      "color": "grisalho"
+    },
+    "eyes": "azuis",
+    "clothing": {
+      "outer": "blusão azul",
+      "inner": "camiseta de algodão",
+      "lower": "calça de trabalho",
+      "footwear": "botas",
+      "accessory": "equipamento de Administradora"
+    }
+  },
+  "behavior": {
+    "temperament": "impulsivo",
+    "fear": "perder suprimentos",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Administradora"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_40",
+      "npc_6"
+    ]
+  },
+  "quest": {
+    "hook": "investiga acusações sobre recursos",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
