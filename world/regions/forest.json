@@ -1,0 +1,64 @@
+{
+  "id": "forest",
+  "name": "Floresta",
+  "position_m": [
+    -900,
+    0,
+    600
+  ],
+  "extent_m": [
+    1800,
+    1600
+  ],
+  "areas": [
+    {
+      "id": "forest_0",
+      "name": "trilha norte",
+      "local_position_m": [
+        -360,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "forest_1",
+      "name": "clareira",
+      "local_position_m": [
+        0,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "forest_2",
+      "name": "árvores ocas",
+      "local_position_m": [
+        360,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "forest_3",
+      "name": "árvores de garrafas",
+      "local_position_m": [
+        -360,
+        0,
+        320
+      ],
+      "discoverable": true
+    }
+  ],
+  "visual": "vegetação densa, trilhas persistentes",
+  "collision": true,
+  "navmesh": true,
+  "map_discovery": true,
+  "assets": {
+    "pbr": true,
+    "lods": 3
+  },
+  "persistent": true
+}
