@@ -1,0 +1,59 @@
+{
+  "id": "npc_9",
+  "name": "Gabriel",
+  "profession": "Vigia",
+  "age": 34,
+  "appearance": {
+    "height_cm": 171,
+    "hair": {
+      "style": "longo trançado",
+      "color": "castanho"
+    },
+    "eyes": "castanhos",
+    "distinguishing_feature": "covinha",
+    "clothing": {
+      "outer": "casaco marrom",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça de trabalho",
+      "footwear": "botas",
+      "accessory": "equipamento de Vigia"
+    }
+  },
+  "story": "abandonou um posto de vigia e teme ser descoberto",
+  "behavior": {
+    "temperament": "impulsivo",
+    "fear": "escuridão",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Vigia"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_10",
+      "npc_16"
+    ]
+  },
+  "quest": {
+    "hook": "abandonou um posto de vigia e teme ser descoberto",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
