@@ -1,0 +1,59 @@
+{
+  "id": "npc_7",
+  "name": "Eduardo",
+  "profession": "Agricultor",
+  "age": 64,
+  "appearance": {
+    "height_cm": 185,
+    "hair": {
+      "style": "cacheado preso",
+      "color": "grisalho"
+    },
+    "eyes": "azuis",
+    "distinguishing_feature": "sardas",
+    "clothing": {
+      "outer": "casaco ocre",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "jeans",
+      "footwear": "botas",
+      "accessory": "equipamento de Agricultor"
+    }
+  },
+  "story": "descobriu sementes que germinam fora da estação",
+  "behavior": {
+    "temperament": "cooperativo",
+    "fear": "perder suprimentos",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Agricultor"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_8",
+      "npc_14"
+    ]
+  },
+  "quest": {
+    "hook": "descobriu sementes que germinam fora da estação",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
