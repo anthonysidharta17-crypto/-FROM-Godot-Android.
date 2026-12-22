@@ -1,0 +1,291 @@
+{
+  "units": "m",
+  "axes": "X east Z south",
+  "buildings": [
+    {
+      "id": "h01",
+      "position": [
+        0,
+        0,
+        12
+      ],
+      "talisman": true
+    },
+    {
+      "id": "h02",
+      "position": [
+        24,
+        0,
+        12
+      ],
+      "talisman": false
+    },
+    {
+      "id": "h03",
+      "position": [
+        48,
+        0,
+        12
+      ],
+      "talisman": true
+    },
+    {
+      "id": "h04",
+      "position": [
+        72,
+        0,
+        12
+      ],
+      "talisman": true
+    },
+    {
+      "id": "h05",
+      "position": [
+        96,
+        0,
+        12
+      ],
+      "talisman": false
+    },
+    {
+      "id": "h06",
+      "position": [
+        120,
+        0,
+        12
+      ],
+      "talisman": true
+    },
+    {
+      "id": "h07",
+      "position": [
+        0,
+        0,
+        -12
+      ],
+      "talisman": true
+    },
+    {
+      "id": "h08",
+      "position": [
+        24,
+        0,
+        -12
+      ],
+      "talisman": false
+    },
+    {
+      "id": "h09",
+      "position": [
+        48,
+        0,
+        -12
+      ],
+      "talisman": true
+    },
+    {
+      "id": "h10",
+      "position": [
+        72,
+        0,
+        -12
+      ],
+      "talisman": true
+    },
+    {
+      "id": "h11",
+      "position": [
+        96,
+        0,
+        -12
+      ],
+      "talisman": false
+    },
+    {
+      "id": "h12",
+      "position": [
+        120,
+        0,
+        -12
+      ],
+      "talisman": true
+    },
+    {
+      "id": "colonia",
+      "position": [
+        180,
+        0,
+        65
+      ],
+      "talisman": true
+    },
+    {
+      "id": "school",
+      "position": [
+        0,
+        0,
+        40
+      ],
+      "talisman": true
+    },
+    {
+      "id": "diner",
+      "position": [
+        24,
+        0,
+        40
+      ],
+      "talisman": false
+    },
+    {
+      "id": "sheriff",
+      "position": [
+        48,
+        0,
+        40
+      ],
+      "talisman": true
+    },
+    {
+      "id": "clinic",
+      "position": [
+        72,
+        0,
+        40
+      ],
+      "talisman": false
+    },
+    {
+      "id": "church",
+      "position": [
+        96,
+        0,
+        40
+      ],
+      "talisman": true
+    },
+    {
+      "id": "market",
+      "position": [
+        120,
+        0,
+        40
+      ],
+      "talisman": false
+    },
+    {
+      "id": "garage",
+      "position": [
+        144,
+        0,
+        40
+      ],
+      "talisman": true
+    },
+    {
+      "id": "warehouse",
+      "position": [
+        144,
+        0,
+        -30
+      ],
+      "talisman": false
+    }
+  ],
+  "roads": [
+    {
+      "id": "main",
+      "points": [
+        [
+          -30,
+          0,
+          0
+        ],
+        [
+          150,
+          0,
+          0
+        ],
+        [
+          180,
+          0,
+          0
+        ]
+      ],
+      "width": 7
+    },
+    {
+      "id": "commercial",
+      "points": [
+        [
+          -24,
+          0,
+          26
+        ],
+        [
+          156,
+          0,
+          26
+        ]
+      ],
+      "width": 6
+    },
+    {
+      "id": "west_connector",
+      "points": [
+        [
+          -24,
+          0,
+          0
+        ],
+        [
+          -24,
+          0,
+          26
+        ]
+      ],
+      "width": 6
+    },
+    {
+      "id": "east_connector",
+      "points": [
+        [
+          156,
+          0,
+          0
+        ],
+        [
+          156,
+          0,
+          26
+        ],
+        [
+          180,
+          0,
+          50
+        ]
+      ],
+      "width": 6
+    },
+    {
+      "id": "colony_access",
+      "points": [
+        [
+          180,
+          0,
+          50
+        ],
+        [
+          180,
+          0,
+          65
+        ]
+      ],
+      "width": 4
+    }
+  ],
+  "road_center_spacing_m": 26,
+  "sidewalk_m": 1.5,
+  "house_center_spacing_m": 24,
+  "initial_talisman_states_are_hidden": true
+}
