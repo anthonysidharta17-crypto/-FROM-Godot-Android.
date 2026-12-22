@@ -1,0 +1,59 @@
+{
+  "id": "npc_19",
+  "name": "Renato",
+  "profession": "Motorista",
+  "age": 60,
+  "appearance": {
+    "height_cm": 173,
+    "hair": {
+      "style": "longo trançado",
+      "color": "grisalho"
+    },
+    "eyes": "azuis",
+    "distinguishing_feature": "covinha",
+    "clothing": {
+      "outer": "casaco azul petróleo",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "jeans",
+      "footwear": "botas",
+      "accessory": "equipamento de Motorista"
+    }
+  },
+  "story": "transportava uma carga que sumiu na estrada",
+  "behavior": {
+    "temperament": "impulsivo",
+    "fear": "perder suprimentos",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Motorista"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_20",
+      "npc_26"
+    ]
+  },
+  "quest": {
+    "hook": "transportava uma carga que sumiu na estrada",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
