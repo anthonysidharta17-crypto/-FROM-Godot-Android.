@@ -1,0 +1,225 @@
+{
+  "id": "clinic",
+  "name": "Posto médico",
+  "position_m": [
+    72,
+    0,
+    40
+  ],
+  "footprint_m": [
+    14,
+    12
+  ],
+  "floors": 1,
+  "wall": {
+    "thickness_m": 0.2,
+    "height_m": 3,
+    "material": "alvenaria com reboco envelhecido",
+    "collision": true
+  },
+  "roof": {
+    "type": "gable",
+    "pitch_deg": 30
+  },
+  "rooms": [
+    {
+      "id": "room_0",
+      "name": "recepção",
+      "rect_m": [
+        0,
+        0,
+        2.3333333333333335,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_1",
+      "name": "triagem",
+      "rect_m": [
+        2.3333333333333335,
+        0,
+        2.3333333333333335,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_2",
+      "name": "consultório",
+      "rect_m": [
+        4.666666666666667,
+        0,
+        2.3333333333333335,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_3",
+      "name": "enfermaria",
+      "rect_m": [
+        7,
+        0,
+        2.3333333333333335,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_4",
+      "name": "farmácia",
+      "rect_m": [
+        9.333333333333334,
+        0,
+        2.3333333333333335,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    },
+    {
+      "id": "room_5",
+      "name": "banheiro",
+      "rect_m": [
+        11.666666666666666,
+        0,
+        2.3333333333333335,
+        12
+      ],
+      "door": {
+        "width_m": 0.9,
+        "height_m": 2.1,
+        "hinge": "left",
+        "open_angle_deg": 95,
+        "lockable": true
+      },
+      "lighting": {
+        "type": "ceiling",
+        "switch": true
+      },
+      "floor": "madeira ou cerâmica conforme uso"
+    }
+  ],
+  "furniture": [
+    {
+      "id": "clinic_f0",
+      "type": "maca",
+      "room_id": "room_0",
+      "position_local_m": [
+        1.1666666666666667,
+        0,
+        2
+      ],
+      "interactive": false,
+      "container_profile": null
+    },
+    {
+      "id": "clinic_f1",
+      "type": "armário médico",
+      "room_id": "room_1",
+      "position_local_m": [
+        3.5,
+        0,
+        2
+      ],
+      "interactive": true,
+      "container_profile": "standard"
+    },
+    {
+      "id": "clinic_f2",
+      "type": "mesa",
+      "room_id": "room_2",
+      "position_local_m": [
+        5.833333333333333,
+        0,
+        2
+      ],
+      "interactive": false,
+      "container_profile": null
+    },
+    {
+      "id": "clinic_f3",
+      "type": "pia",
+      "room_id": "room_3",
+      "position_local_m": [
+        8.166666666666666,
+        0,
+        2
+      ],
+      "interactive": false,
+      "container_profile": null
+    }
+  ],
+  "exterior_door": {
+    "width_m": 1.1,
+    "height_m": 2.1,
+    "lockable": true
+  },
+  "windows": {
+    "width_m": 1.2,
+    "height_m": 1.1,
+    "sill_m": 1,
+    "openable": true
+  },
+  "assets": {
+    "format": "glb",
+    "pbr": true,
+    "collision": true,
+    "navmesh": true
+  }
+}
