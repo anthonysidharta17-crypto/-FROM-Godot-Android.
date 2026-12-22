@@ -1,0 +1,106 @@
+{
+  "screens": [
+    {
+      "id": "main_menu",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "character_select",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "coop_host",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "coop_join",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "load_game",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "settings",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "hud",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "inventory",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "map",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "journal",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "dialogue",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "wardrobe",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "pause",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "death",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    },
+    {
+      "id": "container",
+      "input": "touch",
+      "landscape": true,
+      "back_action": "previous_screen"
+    }
+  ],
+  "subtitles": {
+    "white": true,
+    "black_outline": true,
+    "background": false
+  },
+  "hud": {
+    "health": true,
+    "stamina": true,
+    "hunger": false,
+    "thirst": false,
+    "hygiene": false
+  }
+}
