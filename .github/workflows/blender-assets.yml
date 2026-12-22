@@ -14,9 +14,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install Blender
-        run: sudo apt-get update && sudo apt-get install -y blender
+        run: sudo apt-get update && sudo apt-get install -y blender python3-numpy
       - name: Generate models
-        run: blender -b --python-exit-code 1 --python tools/blender_build.py
+        run: PYTHONPATH=/usr/lib/python3/dist-packages blender -b --python-exit-code 1 --python tools/blender_build.py
       - uses: actions/upload-artifact@v4
         with:
           name: blender-models
