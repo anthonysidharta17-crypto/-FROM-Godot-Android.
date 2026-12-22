@@ -1,0 +1,53 @@
+{
+  "units": "normalized morph weights 0..1",
+  "parameters": {
+    "face_width": 0.5,
+    "jaw_width": 0.5,
+    "chin_length": 0.5,
+    "cheekbone_height": 0.5,
+    "nose_width": 0.5,
+    "nose_length": 0.5,
+    "eye_spacing": 0.5,
+    "eye_size": 0.5,
+    "brow_height": 0.5,
+    "lip_fullness": 0.5,
+    "ear_size": 0.5
+  },
+  "required_blend_shapes": [
+    "blink_left",
+    "blink_right",
+    "jaw_open",
+    "smile_left",
+    "smile_right",
+    "brow_up",
+    "brow_down",
+    "lip_pucker",
+    "viseme_A",
+    "viseme_E",
+    "viseme_I",
+    "viseme_O",
+    "viseme_U",
+    "viseme_M",
+    "viseme_F"
+  ],
+  "rig": {
+    "fingers": 5,
+    "joints_per_finger": 3,
+    "eye_bones": true,
+    "jaw_bone": true
+  },
+  "materials": {
+    "skin": [
+      "albedo",
+      "normal",
+      "roughness",
+      "subsurface"
+    ],
+    "eyes": [
+      "iris",
+      "sclera",
+      "cornea"
+    ],
+    "hair": "individual mesh or cards"
+  }
+}
