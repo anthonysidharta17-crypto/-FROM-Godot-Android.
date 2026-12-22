@@ -1,0 +1,58 @@
+{
+  "id": "npc_36",
+  "name": "Júlio",
+  "profession": "Cozinheiro",
+  "age": 30,
+  "story": "reconcilia grupos rivais",
+  "appearance": {
+    "height_cm": 180,
+    "hair": {
+      "style": "curto ondulado",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "clothing": {
+      "outer": "casaco cinza",
+      "inner": "camiseta de algodão",
+      "lower": "calça de trabalho",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Cozinheiro"
+    }
+  },
+  "behavior": {
+    "temperament": "reservado",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Cozinheiro"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_37",
+      "npc_3"
+    ]
+  },
+  "quest": {
+    "hook": "reconcilia grupos rivais",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
