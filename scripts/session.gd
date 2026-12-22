@@ -2,7 +2,7 @@ extends Node
 const PORT = 24680
 func host() -> Error:
 	var peer = ENetMultiplayerPeer.new()
-	var result = peer.create_server(PORT, 1)
+	var result = peer.create_server(PORT, 2)
 	if result == OK:
 		multiplayer.multiplayer_peer = peer
 	return result
