@@ -1,0 +1,45 @@
+{
+  "discovery": {
+    "initial": "unexplored",
+    "reveal_radius_m": 25,
+    "requires_line_of_sight": true,
+    "inspection_required_for_hidden_attributes": true,
+    "save_per_world": true,
+    "coop_share": true
+  },
+  "markers": {
+    "building_unknown": {
+      "icon": "house",
+      "color": "gray"
+    },
+    "talisman_present": {
+      "icon": "shield",
+      "color": "green"
+    },
+    "talisman_absent": {
+      "icon": "shield_off",
+      "color": "red"
+    },
+    "vehicle_working": {
+      "icon": "car",
+      "color": "green"
+    },
+    "vehicle_broken": {
+      "icon": "wrench",
+      "color": "orange"
+    },
+    "vehicle_unknown": {
+      "icon": "car",
+      "color": "gray"
+    },
+    "portal": {
+      "icon": "tree",
+      "color": "purple"
+    },
+    "clue": {
+      "icon": "note",
+      "color": "yellow"
+    }
+  },
+  "stale_information": "last observed; update on inspection or witnessed change"
+}
