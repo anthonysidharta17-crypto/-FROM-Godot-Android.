@@ -2,6 +2,14 @@ extends Node3D
 var player: CharacterBody3D
 var camera: Camera3D
 var held := {}
+var move_touch := -1
+var look_touch := -1
+var stick_origin := Vector2.ZERO
+var stick_input := Vector2.ZERO
+var yaw := 0.0
+var pitch := 0.35
+var stick_base: Panel
+var stick_knob: Panel
 func _ready():
 	var light = DirectionalLight3D.new()
 	light.rotation_degrees = Vector3(-50,-30,0)
@@ -63,22 +71,55 @@ func _ready():
 	title.text = "Um Lugar Para Nunca Mais Esquecer — Protótipo"
 	title.position = Vector2(16,12)
 	layer.add_child(title)
-	var controls = GridContainer.new()
-	controls.columns = 3
-	layer.add_child(controls)
-	controls.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_LEFT)
-	controls.position = Vector2(20,get_viewport().get_visible_rect().size.y-150)
-	for key in ["","↑","","←","↓","→"]:
-		var button = Button.new()
-		button.text = key
-		button.custom_minimum_size = Vector2(64,64)
-		controls.add_child(button)
-		if key == "":
-			button.modulate.a = 0
-			button.disabled = true
+	stick_base = make_stick(layer, 144, Color(0.15,0.15,0.15,0.55))
+	stick_knob = make_stick(layer, 56, Color(0.85,0.85,0.85,0.8))
+	get_viewport().size_changed.connect(reset_stick)
+	reset_stick()
+func make_stick(layer: CanvasLayer, diameter: float, color: Color) -> Panel:
+	var panel = Panel.new()
+	var style = StyleBoxFlat.new()
+	style.bg_color = color
+	style.set_corner_radius_all(int(diameter / 2))
+	panel.add_theme_stylebox_override("panel", style)
+	panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	panel.size = Vector2.ONE * diameter
+	layer.add_child(panel)
+	return panel
+func reset_stick():
+	move_touch = -1
+	look_touch = -1
+	stick_input = Vector2.ZERO
+	stick_origin = Vector2(100, get_viewport().get_visible_rect().size.y - 100)
+	update_stick()
+func update_stick():
+	stick_base.position = stick_origin - stick_base.size / 2
+	stick_knob.position = stick_origin + stick_input * 54 - stick_knob.size / 2
+func _input(event):
+	if not is_instance_valid(stick_base):
+		return
+	if event is InputEventScreenTouch:
+		if event.pressed:
+			var viewport_size = get_viewport().get_visible_rect().size
+			if event.position.x < viewport_size.x * 0.5 and event.position.y > viewport_size.y * 0.4 and move_touch == -1:
+				move_touch = event.index
+				stick_origin = event.position
+				update_stick()
+			elif event.position.x >= viewport_size.x * 0.5 and look_touch == -1:
+				look_touch = event.index
 		else:
-			button.button_down.connect(func(): held[key] = true)
-			button.button_up.connect(func(): held.erase(key))
+			if event.index == move_touch:
+				move_touch = -1
+				stick_input = Vector2.ZERO
+				update_stick()
+			if event.index == look_touch:
+				look_touch = -1
+	elif event is InputEventScreenDrag:
+		if event.index == move_touch:
+			stick_input = ((event.position - stick_origin) / 54.0).limit_length()
+			update_stick()
+		elif event.index == look_touch:
+			yaw -= event.relative.x * 0.006
+			pitch = clampf(pitch + event.relative.y * 0.004, -0.1, 0.9)
 func add_model_collisions(node: Node):
 	if node is MeshInstance3D:
 		node.create_trimesh_collision()
@@ -109,8 +150,8 @@ func box(pos: Vector3,size: Vector3,color: Color,solid: bool) -> Node3D:
 func _physics_process(delta):
 	if not is_instance_valid(player):
 		return
-	var direction = Vector2(int(held.has("→"))-int(held.has("←")),int(held.has("↓"))-int(held.has("↑")))
+	var direction = stick_input.rotated(-yaw)
 	player.set_move_input(direction)
-	var target = player.global_position + Vector3(0,2.7,4.5)
+	var target = player.global_position + Vector3(0, 4.5 * sin(pitch) + 1.0, 4.5 * cos(pitch)).rotated(Vector3.UP, yaw)
 	camera.global_position = camera.global_position.lerp(target,1.0-exp(-8.0*delta))
 	camera.look_at(player.global_position+Vector3(0,0.5,0))
