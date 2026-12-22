@@ -1,0 +1,37 @@
+{
+  "id": "car08",
+  "name": "caminhonete de serviço",
+  "position_m": [
+    144,
+    0,
+    30
+  ],
+  "working": false,
+  "fuel_percent": 15,
+  "battery_percent": 0,
+  "engine_condition": 20,
+  "repairable": true,
+  "repair_requirements": [
+    "repair_kit",
+    "battery"
+  ],
+  "seats": 4,
+  "doors_interactive": true,
+  "trunk": {
+    "id": "car08_trunk",
+    "contents": {
+      "scrap": 2
+    }
+  },
+  "map": {
+    "initially_hidden": true,
+    "reveal_condition": "inspect_vehicle"
+  },
+  "assets": {
+    "format": "glb",
+    "separate_wheels": true,
+    "door_pivots": true,
+    "interior": true
+  },
+  "script": "res://scripts/vehicle.gd"
+}
