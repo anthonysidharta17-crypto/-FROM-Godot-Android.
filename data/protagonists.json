@@ -1,0 +1,34 @@
+[
+  {
+    "id": "lucas",
+    "name": "Lucas",
+    "role": "Mecânico",
+    "skill": "reparo",
+    "goal": "Restaurar um veículo e investigar a estrada",
+    "appearance": "Cabelo curto escuro, jaqueta de trabalho"
+  },
+  {
+    "id": "isabela",
+    "name": "Isabela",
+    "role": "Paramédica",
+    "skill": "primeiros socorros",
+    "goal": "Proteger os feridos e descobrir a origem das doenças",
+    "appearance": "Cabelo cacheado preso, casaco verde"
+  },
+  {
+    "id": "rafael",
+    "name": "Rafael",
+    "role": "Explorador",
+    "skill": "orientação",
+    "goal": "Mapear a floresta e encontrar uma saída",
+    "appearance": "Barba curta, roupa de trilha"
+  },
+  {
+    "id": "marina",
+    "name": "Marina",
+    "role": "Jornalista",
+    "skill": "investigação",
+    "goal": "Relacionar testemunhos e desaparecimentos",
+    "appearance": "Cabelo ondulado, jaqueta marrom"
+  }
+]
