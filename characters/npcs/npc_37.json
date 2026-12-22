@@ -1,0 +1,58 @@
+{
+  "id": "npc_37",
+  "name": "Karen",
+  "profession": "Tradutora",
+  "age": 37,
+  "story": "decifra inscrições nas árvores",
+  "appearance": {
+    "height_cm": 155,
+    "hair": {
+      "style": "cacheado preso",
+      "color": "castanho"
+    },
+    "eyes": "castanhos",
+    "clothing": {
+      "outer": "casaco marrom",
+      "inner": "camiseta de algodão",
+      "lower": "jeans",
+      "footwear": "botas",
+      "accessory": "equipamento de Tradutora"
+    }
+  },
+  "behavior": {
+    "temperament": "cooperativo",
+    "fear": "escuridão",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Tradutora"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_38",
+      "npc_4"
+    ]
+  },
+  "quest": {
+    "hook": "decifra inscrições nas árvores",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
