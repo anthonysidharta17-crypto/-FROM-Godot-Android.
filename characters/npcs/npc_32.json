@@ -1,0 +1,58 @@
+{
+  "id": "npc_32",
+  "name": "Fábio",
+  "profession": "Encanador",
+  "age": 42,
+  "story": "encontra tubulações sem origem",
+  "appearance": {
+    "height_cm": 172,
+    "hair": {
+      "style": "cacheado preso",
+      "color": "ruivo"
+    },
+    "eyes": "mel",
+    "clothing": {
+      "outer": "casaco cinza",
+      "inner": "camiseta de algodão",
+      "lower": "calça cargo",
+      "footwear": "tênis gastos",
+      "accessory": "equipamento de Encanador"
+    }
+  },
+  "behavior": {
+    "temperament": "cooperativo",
+    "fear": "vozes familiares",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Encanador"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_33",
+      "npc_39"
+    ]
+  },
+  "quest": {
+    "hook": "encontra tubulações sem origem",
+    "fallback": "pista escrita no abrigo"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
