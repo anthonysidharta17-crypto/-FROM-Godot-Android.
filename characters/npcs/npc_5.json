@@ -1,0 +1,59 @@
+{
+  "id": "npc_5",
+  "name": "Caio",
+  "profession": "Eletricista",
+  "age": 50,
+  "appearance": {
+    "height_cm": 163,
+    "hair": {
+      "style": "curto grisalho",
+      "color": "castanho"
+    },
+    "eyes": "castanhos",
+    "distinguishing_feature": "nariz assimétrico",
+    "clothing": {
+      "outer": "casaco vinho",
+      "inner": "camiseta de algodão desgastada",
+      "lower": "calça cargo",
+      "footwear": "botas",
+      "accessory": "equipamento de Eletricista"
+    }
+  },
+  "story": "ouviu uma voz em um rádio desligado",
+  "behavior": {
+    "temperament": "metódico",
+    "fear": "escuridão",
+    "trust_initial": 0,
+    "night_rule": "buscar abrigo protegido antes do anoitecer",
+    "routine": [
+      {
+        "hour": 7,
+        "action": "acordar"
+      },
+      {
+        "hour": 9,
+        "action": "trabalhar como Eletricista"
+      },
+      {
+        "hour": 18,
+        "action": "voltar ao abrigo"
+      }
+    ],
+    "relationship_ids": [
+      "npc_6",
+      "npc_12"
+    ]
+  },
+  "quest": {
+    "hook": "ouviu uma voz em um rádio desligado",
+    "fallback": "pista escrita no abrigo caso o NPC morra"
+  },
+  "asset_requirements": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "facial_blend_shapes": true,
+    "finger_bones": true,
+    "hair_mesh": true,
+    "lods": 3
+  }
+}
