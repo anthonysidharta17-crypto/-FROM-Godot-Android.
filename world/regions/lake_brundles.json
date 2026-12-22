@@ -1,0 +1,54 @@
+{
+  "id": "lake_brundles",
+  "name": "Lago Brundles",
+  "position_m": [
+    700,
+    0,
+    450
+  ],
+  "extent_m": [
+    260,
+    180
+  ],
+  "areas": [
+    {
+      "id": "lake_brundles_0",
+      "name": "margem",
+      "local_position_m": [
+        -52,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "lake_brundles_1",
+      "name": "píer",
+      "local_position_m": [
+        0,
+        0,
+        0
+      ],
+      "discoverable": true
+    },
+    {
+      "id": "lake_brundles_2",
+      "name": "cabana",
+      "local_position_m": [
+        52,
+        0,
+        0
+      ],
+      "discoverable": true
+    }
+  ],
+  "visual": "água com reflexo e profundidade",
+  "collision": true,
+  "navmesh": true,
+  "map_discovery": true,
+  "assets": {
+    "pbr": true,
+    "lods": 3
+  },
+  "persistent": true
+}
