@@ -1,0 +1,75 @@
+{
+  "id": "monster_11",
+  "name": "A Costureira",
+  "appearance": {
+    "clothing": "avental e saia",
+    "hair": "preso",
+    "height_cm": 179,
+    "face": {
+      "jaw_width": 0.4,
+      "eye_spacing": 0.52,
+      "lip_fullness": 0.6699999999999999
+    },
+    "human_form": "aparência humana convincente, sem deformação em repouso"
+  },
+  "behavior": {
+    "tactic": "oferece reparar roupa",
+    "walk_speed": 1.2,
+    "can_run": false,
+    "can_enter_protected_shelter": false,
+    "can_speak": true,
+    "can_coordinate": true,
+    "knowledge": "somente fatos registrados no estado narrativo",
+    "states": [
+      "wander",
+      "observe",
+      "lure",
+      "approach",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ],
+    "dialogue": {
+      "lure": "Seu casaco está rasgado.",
+      "refused": "Eu posso esperar.",
+      "retreat": "Até amanhã."
+    }
+  },
+  "deformation": {
+    "signature": "dedos alongados",
+    "duration_seconds": 1.8,
+    "blend_shapes": {
+      "jaw_open": 0.8,
+      "brow_down": 0.6,
+      "smile_left": 0.7,
+      "smile_right": 0.7
+    },
+    "claws_extend": true,
+    "teeth_reveal": true,
+    "restore_on_recovery": true
+  },
+  "ability": {
+    "id": "psychological_lure",
+    "effect": "oferece reparar roupa"
+  },
+  "combat": {
+    "stun_seconds": 15,
+    "regenerates": true,
+    "grab_requires_contact": true
+  },
+  "assets": {
+    "rig": "humanoid",
+    "separate_clothing": true,
+    "face_schema": "res://characters/face_schema.json",
+    "animations": [
+      "walk",
+      "idle",
+      "talk",
+      "transform",
+      "grab",
+      "stunned",
+      "recover"
+    ]
+  }
+}
