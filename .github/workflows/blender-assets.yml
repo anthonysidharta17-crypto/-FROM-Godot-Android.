@@ -9,6 +9,7 @@ on:
       - 'world/**'
       - 'characters/**'
       - 'project.godot'
+      - 'tests/**'
       - '.github/workflows/blender-assets.yml'
 permissions:
   contents: read
@@ -34,8 +35,29 @@ jobs:
           mkdir -p /tmp/godot-project/assets/generated
           cd blender_output
           find . -name '*.glb' -exec cp --parents '{}' /tmp/godot-project/assets/generated/ \;
-          cd /tmp/godot-project
-          zip -qr /tmp/Um-Lugar-Para-Nunca-Mais-Esquecer.zip .
+      - name: Install Godot 4.4.1
+        run: |
+          curl --fail --location --retry 3 -o /tmp/godot.zip https://github.com/godotengine/godot-builds/releases/download/4.4.1-stable/Godot_v4.4.1-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp/godot-bin
+          sudo install /tmp/godot-bin/Godot_v4.4.1-stable_linux.x86_64 /usr/local/bin/godot
+          godot --version
+      - name: Validate imported project and run smoke tests
+        working-directory: /tmp/godot-project
+        run: |
+          set -o pipefail
+          godot --headless --editor --import 2>&1 | tee /tmp/godot-import.log
+          godot --headless --script res://tests/catalog_test.gd 2>&1 | tee /tmp/godot-catalog.log
+          godot --headless --quit-after 120 2>&1 | tee /tmp/godot-play.log
+          if grep -E 'SCRIPT ERROR:|Parse Error:|ERROR:' /tmp/godot-{import,catalog,play}.log; then exit 1; fi
+      - name: Archive validated project
+        working-directory: /tmp/godot-project
+        run: zip -qr /tmp/Um-Lugar-Para-Nunca-Mais-Esquecer.zip . -x '.godot/*'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: godot-test-logs
+          path: /tmp/godot-*.log
+          if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         with:
           name: Godot-projeto-com-modelos
