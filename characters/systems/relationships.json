@@ -1,0 +1,64 @@
+{
+  "directed": true,
+  "dimensions": {
+    "trust": [
+      -100,
+      100
+    ],
+    "affection": [
+      -100,
+      100
+    ],
+    "respect": [
+      -100,
+      100
+    ],
+    "resentment": [
+      0,
+      100
+    ]
+  },
+  "events": {
+    "help": {
+      "trust": 12,
+      "respect": 8
+    },
+    "promise_kept": {
+      "trust": 15
+    },
+    "promise_broken": {
+      "trust": -20,
+      "resentment": 15
+    },
+    "shared_danger": {
+      "affection": 10
+    },
+    "insult": {
+      "respect": -10,
+      "resentment": 8
+    },
+    "betrayal": {
+      "trust": -40,
+      "resentment": 35
+    }
+  },
+  "thresholds": {
+    "confidant": 65,
+    "friend": 35,
+    "neutral": 0,
+    "distrust": -30,
+    "hostile": -65
+  },
+  "memory": {
+    "event_id": true,
+    "witness_ids": true,
+    "day": true,
+    "rumor_requires_source": true
+  },
+  "death": {
+    "notify_close_contacts": true,
+    "grief_scaled_by_affection": true,
+    "quest_fallback": true
+  },
+  "persistence": true
+}
