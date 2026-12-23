@@ -6,5 +6,6 @@ run/main_scene="res://scenes/main.tscn"
 renderer/rendering_method="mobile"
 renderer/rendering_method.mobile="mobile"
 [autoload]
+Campaign="*res://scripts/campaign.gd"
 World="*res://scripts/world.gd"
 Session="*res://scripts/session.gd"
