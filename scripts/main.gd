@@ -7,7 +7,7 @@ var look_touch := -1
 var stick_origin := Vector2.ZERO
 var stick_input := Vector2.ZERO
 var yaw := 0.0
-var pitch := 0.35
+var pitch := 0.0
 var stick_base: Panel
 var stick_knob: Panel
 func _ready():
@@ -61,8 +61,12 @@ func _ready():
 		var hero = load(hero_path).instantiate()
 		player.add_child(hero)
 		hero.position.y = -1.0
+		hero.hide()
 		player.get_node("Placeholder").hide()
+	player.get_node("Placeholder").hide()
 	camera = Camera3D.new()
+	camera.fov = 80.0
+	camera.near = 0.05
 	add_child(camera)
 	camera.current = true
 	var layer = CanvasLayer.new()
@@ -120,7 +124,7 @@ func _input(event):
 			update_stick()
 		elif event.index == look_touch:
 			yaw -= event.relative.x * 0.006
-			pitch = clampf(pitch + event.relative.y * 0.004, -0.1, 0.9)
+			pitch = clampf(pitch - event.relative.y * 0.004, -1.35, 1.35)
 func add_model_collisions(node: Node):
 	if node is MeshInstance3D:
 		node.create_trimesh_collision()
@@ -156,9 +160,8 @@ func _physics_process(delta):
 		return
 	var direction = stick_input.rotated(-yaw)
 	player.set_move_input(direction)
-	var target = player.global_position + Vector3(0, 4.5 * sin(pitch) + 1.0, 4.5 * cos(pitch)).rotated(Vector3.UP, yaw)
-	camera.global_position = camera.global_position.lerp(target,1.0-exp(-8.0*delta))
-	camera.look_at(player.global_position+Vector3(0,0.5,0))
+	camera.global_position = player.global_position + Vector3(0,0.65,0)
+	camera.rotation = Vector3(pitch,yaw,0)
 
 var menu_open := true
 var menu_panel: PanelContainer
@@ -243,5 +246,5 @@ func load_game():
 	player.global_position = vec(data.position)
 	player.velocity = Vector3.ZERO
 	yaw = float(data.get("yaw",0))
-	pitch = float(data.get("pitch",0.35))
+	pitch = float(data.get("pitch",0.0))
 	set_menu(false)
