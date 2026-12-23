@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'tools/blender_build.py'
+      - 'tools/audit_generated_assets.py'
       - 'tools/render_asset_evidence.py'
       - 'scripts/**'
       - 'scenes/**'
@@ -24,6 +25,14 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y blender python3-numpy
       - name: Generate models
         run: PYTHONPATH=/usr/lib/python3/dist-packages blender -b --python-exit-code 1 --python tools/blender_build.py
+      - name: Audit generated geometry
+        run: python3 tools/audit_generated_assets.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: asset-quality-report
+          path: blender_output/quality-report.json
+          if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         with:
           name: blender-models
@@ -61,7 +70,7 @@ jobs:
           if grep -E 'SCRIPT ERROR:|Parse Error:|ERROR:' /tmp/godot-{import,catalog,play}.log; then exit 1; fi
       - name: Archive validated project
         working-directory: /tmp/godot-project
-        run: zip -qr /tmp/Um-Lugar-Para-Nunca-Mais-Esquecer.zip . -x '.godot/*'
+        run: zip -qr /tmp/Um-Lugar.zip . -x '.godot/*'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -71,5 +80,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Godot-projeto-com-modelos
-          path: /tmp/Um-Lugar-Para-Nunca-Mais-Esquecer.zip
+          path: /tmp/Um-Lugar.zip
           if-no-files-found: error
