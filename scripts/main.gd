@@ -68,13 +68,14 @@ func _ready():
 	var layer = CanvasLayer.new()
 	add_child(layer)
 	var title = Label.new()
-	title.text = "Um Lugar Para Nunca Mais Esquecer — Protótipo"
+	title.text = "Um Lugar"
 	title.position = Vector2(16,12)
 	layer.add_child(title)
 	stick_base = make_stick(layer, 144, Color(0.15,0.15,0.15,0.55))
 	stick_knob = make_stick(layer, 56, Color(0.85,0.85,0.85,0.8))
 	get_viewport().size_changed.connect(reset_stick)
 	reset_stick()
+	build_menu(layer)
 func make_stick(layer: CanvasLayer, diameter: float, color: Color) -> Panel:
 	var panel = Panel.new()
 	var style = StyleBoxFlat.new()
@@ -95,7 +96,7 @@ func update_stick():
 	stick_base.position = stick_origin - stick_base.size / 2
 	stick_knob.position = stick_origin + stick_input * 54 - stick_knob.size / 2
 func _input(event):
-	if not is_instance_valid(stick_base):
+	if not is_instance_valid(stick_base) or menu_open:
 		return
 	if event is InputEventScreenTouch:
 		if event.pressed:
@@ -150,8 +151,97 @@ func box(pos: Vector3,size: Vector3,color: Color,solid: bool) -> Node3D:
 func _physics_process(delta):
 	if not is_instance_valid(player):
 		return
+	if menu_open:
+		player.set_move_input(Vector2.ZERO)
+		return
 	var direction = stick_input.rotated(-yaw)
 	player.set_move_input(direction)
 	var target = player.global_position + Vector3(0, 4.5 * sin(pitch) + 1.0, 4.5 * cos(pitch)).rotated(Vector3.UP, yaw)
 	camera.global_position = camera.global_position.lerp(target,1.0-exp(-8.0*delta))
 	camera.look_at(player.global_position+Vector3(0,0.5,0))
+
+var menu_open := true
+var menu_panel: PanelContainer
+var save_status: Label
+const SAVE_PATH = "user://um_lugar_save.json"
+func build_menu(layer: CanvasLayer):
+	var pause_button = Button.new()
+	pause_button.text = "Menu"
+	pause_button.position = Vector2(16,48)
+	layer.add_child(pause_button)
+	pause_button.pressed.connect(func(): set_menu(true))
+	menu_panel = PanelContainer.new()
+	layer.add_child(menu_panel)
+	menu_panel.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
+	menu_panel.custom_minimum_size = Vector2(280,260)
+	menu_panel.grow_horizontal = Control.GROW_DIRECTION_BOTH
+	menu_panel.grow_vertical = Control.GROW_DIRECTION_BOTH
+	var style = StyleBoxFlat.new()
+	style.bg_color = Color(0.035,0.045,0.045,0.94)
+	style.set_corner_radius_all(12)
+	style.content_margin_left = 24
+	style.content_margin_right = 24
+	style.content_margin_top = 20
+	style.content_margin_bottom = 20
+	menu_panel.add_theme_stylebox_override("panel",style)
+	var column = VBoxContainer.new()
+	column.add_theme_constant_override("separation",10)
+	menu_panel.add_child(column)
+	var heading = Label.new()
+	heading.text = "UM LUGAR"
+	heading.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	heading.add_theme_font_size_override("font_size",32)
+	column.add_child(heading)
+	var new_button = Button.new()
+	new_button.text = "Novo jogo"
+	column.add_child(new_button)
+	new_button.pressed.connect(func():
+		player.position = Vector3(0,1.1,0)
+		player.velocity = Vector3.ZERO
+		set_menu(false))
+	var resume_button = Button.new()
+	resume_button.text = "Retomar partida"
+	column.add_child(resume_button)
+	resume_button.pressed.connect(func(): set_menu(false))
+	var load_button = Button.new()
+	load_button.text = "Carregar salvamento"
+	column.add_child(load_button)
+	load_button.pressed.connect(load_game)
+	var save_button = Button.new()
+	save_button.text = "Salvar partida"
+	column.add_child(save_button)
+	save_button.pressed.connect(save_game)
+	save_status = Label.new()
+	column.add_child(save_status)
+	camera.global_position = player.global_position + Vector3(8,5,10)
+	camera.look_at(player.global_position)
+	set_menu(true)
+func set_menu(open: bool):
+	menu_open = open
+	menu_panel.visible = open
+	reset_stick()
+	stick_base.visible = not open
+	stick_knob.visible = not open
+	player.set_physics_process(not open)
+func save_game():
+	var p = player.global_position
+	var file = FileAccess.open(SAVE_PATH,FileAccess.WRITE)
+	if file == null:
+		save_status.text = "Falha ao salvar"
+		return
+	file.store_string(JSON.stringify({"position":[p.x,p.y,p.z],"yaw":yaw,"pitch":pitch}))
+	file.close()
+	save_status.text = "Posição salva"
+func load_game():
+	if not FileAccess.file_exists(SAVE_PATH):
+		save_status.text = "Nenhum salvamento"
+		return
+	var data = JSON.parse_string(FileAccess.get_file_as_string(SAVE_PATH))
+	if not data is Dictionary or not data.get("position") is Array or data.position.size() != 3:
+		save_status.text = "Salvamento inválido"
+		return
+	player.global_position = vec(data.position)
+	player.velocity = Vector3.ZERO
+	yaw = float(data.get("yaw",0))
+	pitch = float(data.get("pitch",0.35))
+	set_menu(false)
