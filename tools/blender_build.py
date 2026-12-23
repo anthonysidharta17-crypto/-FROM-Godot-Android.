@@ -72,6 +72,53 @@ for p in sorted((root/'world/buildings').glob('*.json')):
         for x in (-w/2-t/2-.025,w/2+t/2+.025):
             shape('Side baseboard',(x,0,z+.18),(.06,l,.16),trim)
         shape('Rear baseboard',(0,l/2+t/2+.025,z+.18),(w,.06,.16),trim)
+    # Individual exterior boards and roof courses; bounded mesh budget.
+    palette=[material('Timber tone %02d'%i,(.25+i*.019,.17+i*.013,.10+i*.009),.85) for i in range(7)]
+    tiles=[material('Shingle tone %02d'%i,(.095+i*.013,.09+i*.012,.08+i*.011),.9) for i in range(5)]
+    def board(n,loc,size,i):
+        return shape(n,loc,size,palette[i%len(palette)])
+    for level in range(floors):
+        z=level*h
+        rows=math.ceil(h/.22)
+        for j in range(rows):
+            bh=min(.22,h-j*.22)
+            zz=z+j*.22+bh/2
+            for sign in (-1,1):
+                board('Side clapboard',(sign*(w/2+t/2+.022),0,zz),(.045,l,bh-.008),j+level+sign)
+            board('Rear clapboard',(0,l/2+t/2+.022,zz),(w,.045,bh-.008),j+2)
+            if j*.22>=dh:
+                board('Front clapboard',(0,-l/2-t/2-.022,zz),(w,.045,bh-.008),j+4)
+            else:
+                for sign in (-1,1):
+                    board('Front clapboard',(sign*(w+dw)/4,-l/2-t/2-.022,zz),((w-dw)/2,.045,bh-.008),j+sign)
+        for j in range(min(40,math.ceil(w/.24))):
+            bw=w/min(40,math.ceil(w/.24))
+            board('Interior floor plank',(-w/2+(j+.5)*bw,0,z+.215),(bw-.006,l,.03),j)
+    for sign in (-1,1):
+        courses=10
+        columns=12
+        for j in range(courses):
+            a=(j+.5)*half/courses
+            for k in range(columns):
+                length=(l+2*over)/columns
+                y=-l/2-over+(k+.5)*length
+                sh=shape('Individual roof shingle',(sign*a,y,h*floors+(half-a)*math.tan(pitch)+.12),(half/courses/math.cos(pitch)+.025,length-.012,.045),tiles[(j*7+k*3+int(sign))%5])
+                sh.rotation_euler.y=sign*pitch
+    for sign in (-1,1):
+        x=sign*(w/2+.12)
+        for y in (-l/2,l/2):
+            shape('Exposed eave support',(x,y,h*floors-.12),(.18,.18,.42),trim)
+    # Join static decorative meshes by material to reduce draw calls.
+    groups={}
+    for obj in list(bpy.context.scene.objects):
+        if obj.type=='MESH' and obj.name.startswith(('Side clapboard','Rear clapboard','Front clapboard','Interior floor plank','Individual roof shingle','Exposed eave support')):
+            groups.setdefault(obj.data.materials[0].name,[]).append(obj)
+    for name,objs in groups.items():
+        bpy.ops.object.select_all(action='DESELECT')
+        for obj in objs: obj.select_set(True)
+        bpy.context.view_layer.objects.active=objs[0]
+        bpy.ops.object.join()
+        bpy.context.object.name='Detail batch '+name
     save(p,'buildings')
 for category in ('protagonists','npcs','monsters'):
     for p in sorted((root/'characters'/category).glob('*.json')):
