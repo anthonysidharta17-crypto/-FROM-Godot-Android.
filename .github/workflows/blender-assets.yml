@@ -63,6 +63,13 @@ jobs:
           mkdir -p /tmp/godot-project/assets/generated
           cd blender_output
           find . -name '*.glb' -exec cp --parents '{}' /tmp/godot-project/assets/generated/ \;
+      - name: Bundle open source dialogue addon
+        run: |
+          git clone --depth 1 --branch v3.10.4 https://github.com/nathanhoad/godot_dialogue_manager.git /tmp/dialogue-manager
+          mkdir -p /tmp/godot-project/addons /tmp/godot-project/third_party_licenses
+          cp -a /tmp/dialogue-manager/addons/dialogue_manager /tmp/godot-project/addons/
+          cp /tmp/dialogue-manager/LICENSE /tmp/godot-project/third_party_licenses/dialogue_manager.txt
+          git -C /tmp/dialogue-manager rev-parse HEAD > /tmp/godot-project/third_party_licenses/dialogue_manager.commit
       - name: Install Godot 4.5.1
         run: |
           curl --fail --location --retry 3 -o /tmp/godot.zip https://github.com/godotengine/godot-builds/releases/download/4.5.1-stable/Godot_v4.5.1-stable_linux.x86_64.zip
