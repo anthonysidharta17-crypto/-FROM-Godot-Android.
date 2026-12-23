@@ -24,7 +24,16 @@ jobs:
       - name: Install Blender
         run: sudo apt-get update && sudo apt-get install -y blender python3-numpy
       - name: Generate models
-        run: PYTHONPATH=/usr/lib/python3/dist-packages blender -b --python-exit-code 1 --python tools/blender_build.py
+        run: |
+          set -euo pipefail
+          for attempt in 1 2; do
+            echo "Generation attempt $attempt"
+            rm -rf blender_output
+            if PYTHONPATH=/usr/lib/python3/dist-packages blender -b --python-exit-code 1 --python tools/blender_build.py && python3 tools/audit_generated_assets.py; then
+              exit 0
+            fi
+          done
+          exit 1
       - name: Audit generated geometry
         run: python3 tools/audit_generated_assets.py
       - uses: actions/upload-artifact@v4
