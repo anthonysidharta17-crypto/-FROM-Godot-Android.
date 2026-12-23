@@ -80,6 +80,7 @@ func _ready():
 	get_viewport().size_changed.connect(reset_stick)
 	reset_stick()
 	build_menu(layer)
+	build_exploration_hud(layer)
 func make_stick(layer: CanvasLayer, diameter: float, color: Color) -> Panel:
 	var panel = Panel.new()
 	var style = StyleBoxFlat.new()
@@ -248,3 +249,38 @@ func load_game():
 	yaw = float(data.get("yaw",0))
 	pitch = float(data.get("pitch",0.0))
 	set_menu(false)
+
+var flashlight: SpotLight3D
+var objective_label: Label
+func build_exploration_hud(layer: CanvasLayer):
+	flashlight = SpotLight3D.new()
+	flashlight.light_energy = 3.0
+	flashlight.spot_range = 24.0
+	flashlight.spot_angle = 32.0
+	flashlight.shadow_enabled = true
+	camera.add_child(flashlight)
+	flashlight.visible = false
+	var button = Button.new()
+	button.text = "Lanterna"
+	layer.add_child(button)
+	button.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT)
+	button.offset_left = -130
+	button.offset_top = -100
+	button.offset_right = -20
+	button.offset_bottom = -50
+	button.pressed.connect(func():
+		if not menu_open:
+			flashlight.visible = not flashlight.visible)
+	objective_label = Label.new()
+	objective_label.position = Vector2(16,90)
+	layer.add_child(objective_label)
+	Campaign.chapter_changed.connect(func(_id): refresh_objective())
+	Campaign.objective_completed.connect(func(_objective): refresh_objective())
+	refresh_objective()
+func refresh_objective():
+	var chapter = Campaign.current_chapter()
+	var remaining: Array[String] = []
+	for objective in chapter.get("objectives",[]):
+		if not Campaign.completed.has(str(Campaign.chapter_id)+":"+str(objective)):
+			remaining.append(str(objective))
+	objective_label.text = "Objetivo: " + (remaining[0] if not remaining.is_empty() else "Capítulo concluído")
