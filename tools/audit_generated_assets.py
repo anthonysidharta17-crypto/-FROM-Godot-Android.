@@ -35,6 +35,22 @@ for catalog,category in [('world/buildings','buildings'),('characters/protagonis
                 assert skins, 'Character GLB has no skin/armature'
                 assert animations, 'Character GLB has no exported animation'
                 assert weighted_meshes, 'Character GLB has no joint-weighted mesh'
+                # Verify skin references and vertex attribute cardinality, not just names.
+                node_count=len(doc.get('nodes',[]))
+                for skin in skins:
+                    joints=skin.get('joints',[])
+                    assert len(joints)>=2, 'Character skin has fewer than two joints'
+                    assert all(isinstance(j,int) and 0<=j<node_count for j in joints), 'Skin references an invalid joint node'
+                for mesh in doc.get('meshes',[]):
+                    for primitive in mesh.get('primitives',[]):
+                        attrs=primitive.get('attributes',{})
+                        if 'JOINTS_0' in attrs and 'WEIGHTS_0' in attrs:
+                            position_count=doc['accessors'][attrs['POSITION']]['count']
+                            joint_count=doc['accessors'][attrs['JOINTS_0']]['count']
+                            weight_count=doc['accessors'][attrs['WEIGHTS_0']]['count']
+                            assert position_count==joint_count==weight_count, 'Skin attributes do not match vertex count'
+                animated_nodes={channel.get('target',{}).get('node') for animation in animations for channel in animation.get('channels',[])}
+                assert any(j in animated_nodes for skin in skins for j in skin.get('joints',[])), 'No animation channel targets a skinned joint'
             # Buildings must expose articulated door/window nodes, not only static walls.
             if category=='buildings':
                 node_names=[str(node.get('name','')).lower() for node in doc.get('nodes',[])]
