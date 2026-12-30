@@ -21,6 +21,25 @@ for catalog,category in [('world/buildings','buildings'),('characters/protagonis
                         index=primitive.get('indices',primitive['attributes']['POSITION'])
                         triangles+=doc['accessors'][index]['count']//3
             assert triangles>0,'Empty triangle geometry'
+            # A non-empty GLB is not proof of a production-ready asset.
+            # Character deliverables must contain a real skinned mesh and animation.
+            if category in ('protagonists','npcs','monsters'):
+                skins=doc.get('skins',[])
+                animations=doc.get('animations',[])
+                weighted_meshes=0
+                for mesh in doc.get('meshes',[]):
+                    for primitive in mesh.get('primitives',[]):
+                        attrs=primitive.get('attributes',{})
+                        if 'JOINTS_0' in attrs and 'WEIGHTS_0' in attrs:
+                            weighted_meshes+=1
+                assert skins, 'Character GLB has no skin/armature'
+                assert animations, 'Character GLB has no exported animation'
+                assert weighted_meshes, 'Character GLB has no joint-weighted mesh'
+            # Buildings must expose articulated door/window nodes, not only static walls.
+            if category=='buildings':
+                node_names=[str(node.get('name','')).lower() for node in doc.get('nodes',[])]
+                articulated=[name for name in node_names if any(token in name for token in ('door','window'))]
+                assert articulated, 'Building GLB has no articulated door/window nodes'
             report['assets'].append({'id':source.stem,'category':category,'triangles':triangles,'bytes':len(data)})
             if category=='buildings' and triangles>6700:
                 report['warnings'].append(f'{source.stem}: {triangles} triangles exceeds reference budget')
