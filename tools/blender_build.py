@@ -154,3 +154,89 @@ for category in ('protagonists','npcs','monsters'):
         s('Nose',(0,-.112,1.57),(.045,.055,.065),skin)
         save(p,category)
 assert list(out.rglob('*.glb'))
+
+
+# Articulated architectural pass: add real animated door/window leaves to every
+# generated building before the GLB audit. These are authored mesh objects with
+# hinge pivots and exported animation channels, not metadata-only placeholders.
+def add_articulated_openings(blend_path, source_path):
+    bpy.ops.wm.open_mainfile(filepath=str(blend_path))
+    spec=json.loads(source_path.read_text())
+    footprint=spec.get('footprint_m',[8,10])
+    w,l=float(footprint[0]),float(footprint[1])
+    h=float(spec.get('ceiling_height_m',2.7))
+    t=float(spec.get('wall_thickness_m',.2))
+    door=spec.get('openings',{}).get('front_door',{})
+    dw=float(door.get('width_m',.9))
+    dh=min(h,float(door.get('height_m',2.1)))
+    wood=bpy.data.materials.get('Weathered wood') or material('Door timber PBR',(.19,.12,.075),.78)
+    trim=bpy.data.materials.get('Aged painted trim') or material('Opening trim PBR',(.24,.21,.17),.82)
+    glass=bpy.data.materials.get('Window glass PBR') or material('Window glass PBR',(.12,.2,.23),.18)
+    if glass.use_nodes:
+        bs=glass.node_tree.nodes.get('Principled BSDF')
+        if bs:
+            bs.inputs['Metallic'].default_value=.15
+            bs.inputs['Transmission'].default_value=.72
+            bs.inputs['IOR'].default_value=1.45
+    def cube_obj(name,loc,scale,mat):
+        bpy.ops.mesh.primitive_cube_add(size=1,location=loc)
+        obj=bpy.context.object
+        obj.name=name
+        obj.dimensions=scale
+        bpy.ops.object.transform_apply(location=False,rotation=False,scale=True)
+        obj.data.materials.append(mat)
+        bevel=obj.modifiers.new('Soft manufactured edges','BEVEL')
+        bevel.width=.012
+        bevel.segments=2
+        obj.modifiers.new('Weighted corner normals','WEIGHTED_NORMAL')
+        return obj
+    # Door leaf rotates around a physical hinge axis at the left jamb.
+    pivot=bpy.data.objects.new('Door_Hinge_Main',None)
+    bpy.context.collection.objects.link(pivot)
+    pivot.location=(-dw/2,-l/2-t*.62,dh/2)
+    leaf=cube_obj('Door_Leaf_Main',(0,0,0),(dw-.055,.075,dh-.05),wood)
+    leaf.parent=pivot
+    leaf.location=(dw/2,0,0)
+    for z in (-dh*.32,dh*.32):
+        cube_obj('Door panel trim',(dw/2,-.043,z),(dw*.72,.018,.035),trim).parent=pivot
+    pivot.rotation_mode='XYZ'
+    pivot.rotation_euler.z=0
+    pivot.keyframe_insert(data_path='rotation_euler',frame=1)
+    pivot.rotation_euler.z=math.radians(72)
+    pivot.keyframe_insert(data_path='rotation_euler',frame=24)
+    # A pair of hinged window leaves is placed on the long side wall.
+    win_w=min(1.25,max(.8,w*.18))
+    win_h=min(1.0,max(.75,h*.36))
+    wx=w/2+t*.62
+    wy=0.0
+    wz=min(h-.75,max(1.25,h*.62))
+    for side in (-1,1):
+        xoff=side*win_w*.25
+        wp=bpy.data.objects.new('Window_Hinge_'+('L' if side<0 else 'R'),None)
+        bpy.context.collection.objects.link(wp)
+        wp.location=(wx,wy+xoff,wz)
+        pane=cube_obj('Window_Leaf_Glass',(0,0,0),(t*.22,win_w*.48,win_h),glass)
+        pane.parent=wp
+        pane.location=(0,-side*win_w*.24,0)
+        for edge in (-1,1):
+            bar=cube_obj('Window_Sash',(0,0,0),(t*.35,.035,win_h+.04),trim)
+            bar.parent=wp
+            bar.location=(0,-side*win_w*.24+edge*win_w*.235,0)
+        wp.rotation_mode='XYZ'
+        wp.rotation_euler.x=0
+        wp.keyframe_insert(data_path='rotation_euler',frame=1)
+        wp.rotation_euler.x=math.radians(side*48)
+        wp.keyframe_insert(data_path='rotation_euler',frame=24)
+    scene=bpy.context.scene
+    scene.frame_start=1
+    scene.frame_end=24
+    scene.frame_set(1)
+    bpy.ops.wm.save_as_mainfile(filepath=str(blend_path))
+    glb_path=blend_path.with_suffix('.glb')
+    bpy.ops.export_scene.gltf(filepath=str(glb_path),export_format='GLB',export_animations=True,export_skins=True)
+    return glb_path
+
+for source in sorted((root/'world/buildings').glob('*.json')):
+    blend_path=out/'buildings'/(source.stem+'.blend')
+    if blend_path.exists():
+        add_articulated_openings(blend_path,source)
