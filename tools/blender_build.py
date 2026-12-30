@@ -223,9 +223,9 @@ def add_articulated_openings(blend_path, source_path):
             bar.parent=wp
             bar.location=(0,-side*win_w*.24+edge*win_w*.235,0)
         wp.rotation_mode='XYZ'
-        wp.rotation_euler.x=0
+        wp.rotation_euler.z=0
         wp.keyframe_insert(data_path='rotation_euler',frame=1)
-        wp.rotation_euler.x=math.radians(side*48)
+        wp.rotation_euler.z=math.radians(side*48)
         wp.keyframe_insert(data_path='rotation_euler',frame=24)
     scene=bpy.context.scene
     scene.frame_start=1
